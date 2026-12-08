@@ -1,0 +1,1587 @@
+TY  - CONF
+TI  - Evaluating Electric Charge Variation Sensors for Camera-free Eye Tracking on Smart Glasses
+T2  - 2025 32nd IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+SP  - 1
+EP  - 4
+AU  - A. Magdaleno
+AU  - P. Bonazzi
+AU  - T. Polonelli
+AU  - M. Magno
+PY  - 2025
+KW  - Electrooculography
+KW  - Portable computers
+KW  - Accuracy
+KW  - Working environment noise
+KW  - Tiny machine learning
+KW  - Noise
+KW  - Sensor systems
+KW  - Robustness
+KW  - Recording
+KW  - Smart glasses
+KW  - Eye Movement Classification
+KW  - Q-Var Sensor
+DO  - 10.1109/ICECS66544.2025.11270819
+JO  - 2025 32nd IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+IS  - 
+SN  - 2995-0589
+VO  - 
+VL  - 
+JA  - 2025 32nd IEEE International Conference on Electronics, Circuits and Systems (ICECS)
+Y1  - 17-19 Nov. 2025
+AB  - Contactless Electrooculography (EOG) using electric charge variation (QVar) sensing has recently emerged as a promising eye-tracking technique on wearable devices. Q-var enables low-power and unobtrusive interaction without requiring skin-contact electrodes. Previous work demonstrated that such systems can accurately classify eye movements using onboard TinyML under controlled laboratory conditions. However, the performance and robustness of contactless EOG in real-world scenarios—where environmental noise and user variability are significant—remain largely unexplored. In this paper, we present a field evaluation of a previously proposed QVar-based eye-tracking system, assessing its limitations in everyday usage contexts across 29 users and 100 recordings in everyday scenarios, such as working in front of a laptop. Our results show that classification accuracy varies between 57% and 89% depending on the user, with an average of 74.5%, degrading significantly in the presence of nearby electronic noise sources. Our experimental results show that contactless EOG remains viable under realistic conditions, though subject variability and environmental factors can significantly affect classification accuracy. The findings inform the future development of wearable gaze interfaces for human-computer interaction and augmented reality, supporting the transition of this technology from prototype to practice.
+ER  - 
+
+TY  - CONF
+TI  - FPGA-Accelerated Object Detection and RRT Path Planning for Real-Time Autonomous Navigation
+T2  - 2026 2nd International Conference on Computing for Sustainability and Intelligent Future (COMP-SIF)
+SP  - 1
+EP  - 6
+AU  - S. Baliga
+AU  - M. U. Kumari
+AU  - M. Kakamari
+AU  - G. S. Cholaki
+AU  - M. K. L. Narasimha
+PY  - 2026
+KW  - Field programmable gate arrays
+KW  - Integrated circuits
+KW  - Central Processing Unit
+KW  - Circuits
+KW  - Circuits and systems
+KW  - Feedback
+KW  - System-on-chip
+KW  - Very large scale integration
+KW  - Electronic circuits
+KW  - Internet of Things
+KW  - Autonomous Navigation
+KW  - FPGA acceleration
+KW  - YOLOv3
+KW  - Rapidly-exploring Random Tree (RRT)
+KW  - object detection
+KW  - path planning
+KW  - urban navigation
+KW  - real-time systems
+DO  - 10.1109/COMP-SIF69752.2026.11481863
+JO  - 2026 2nd International Conference on Computing for Sustainability and Intelligent Future (COMP-SIF)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 2nd International Conference on Computing for Sustainability and Intelligent Future (COMP-SIF)
+Y1  - 13-14 March 2026
+AB  - Real-time autonomous navigation in an urban setting demands efficient perception and path planning. Conventional software-centric methods are unable to satisfy real-time and low-power requirements, especially in embedded devices. The proposed work introduces an integrated FPGA-accelerated system that combines deep learning for object detection and RRT path planning for real-time autonomous navigation. YOLO-v3 is mapped to the PYNQ-Z2 FPGA using DPU acceleration to enable rapid detection of dynamic obstacles such as cars and pedestrians, and an in-depth analysis of the implementation and performance of RRT for real-time path planning in an urban setting comprising large-scale road maps. Conventional RRT has proven difficult to scale for implementation in graphs possessing over 150,000 nodes, which is resolved using an optimized exploration-exploitation strategy for efficient exploration of the configuration space, balancing randomness and goal-oriented exploration for effective tree exploration. System architecture is developed using Python/NetworkX and uses an efficient progressive wave approach for tree construction and maintains adaptability through controlled tree depth. Performance analysis using simulation on ten real-world urban map settings based on OpenStreetMap proves robust and efficient for real-time navigation, incurring an average planning cost of 526 ms and tree construction time of 73 ms, and an optimality ratio of $1.03 \pm 0.02$, which signifies the vicinity to an optimum path. These efficacy metrics indicate that FPGA-accelerated perception in combination with optimized RRT can deliver deterministic real-time system requirements for efficient low-power autonomous navigation in real-world urban settings.
+ER  - 
+
+TY  - CONF
+TI  - 28Nm Ferroelectric Field Effect Transistor Based Associative Memory Array for Few-Shot Learning and Genome Analysis
+T2  - 2025 International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)
+SP  - 01
+EP  - 02
+AU  - A. Vardar
+AU  - N. Laleni
+AU  - M. Li
+AU  - M. M. Sharifi
+AU  - M. Günter
+AU  - F. Müller
+AU  - Y. Qian
+AU  - C. Zhuo
+AU  - X. Yin
+AU  - M. Niemier
+AU  - X. S. Hu
+AU  - K. Seidel
+AU  - K. Ni
+AU  - T. Kämpfe
+PY  - 2025
+KW  - Power demand
+KW  - Measurement uncertainty
+KW  - Genomics
+KW  - Very large scale integration
+KW  - In-memory computing
+KW  - Cams
+KW  - Bioinformatics
+KW  - Few shot learning
+KW  - FeFETs
+KW  - Pattern matching
+KW  - FeFET
+KW  - Content-Addressable Memory
+KW  - Array
+KW  - In Memory Computing
+KW  - Genome Analysis
+KW  - Few-Shot Learning
+DO  - 10.1109/VLSITSA64674.2025.11047064
+JO  - 2025 International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)
+Y1  - 21-24 April 2025
+AB  - Content-Addressable Memories (CAMs) enable data retrieval based on content rather than specific addresses, making them invaluable for rapid data search and pattern matching. Efficient computation in these systems requires minimal latency and power consumption, particularly for embedded applications. The parallelization of in-memory computing (IMC) significantly enhances both search latency and power efficiency. This work presents, the use of ferroelectric field-effect transistors (FeFETs) in a 1 kb CAM array, applied to two key use cases: one/few-shot learning in memory-augmented neural networks and read mapping in genome analysis for bioinformatics. Both applications demonstrate software-level accuracy alongside ultra-low power consumption.
+ER  - 
+
+TY  - CONF
+TI  - Development of LPPT based High Gain Configurations of Modified SEPIC Converters for Renewable Energy
+T2  - 2025 4th International Conference on Sentiment Analysis and Deep Learning (ICSADL)
+SP  - 634
+EP  - 641
+AU  - I. R
+AU  - R. R. R S
+AU  - N. A
+AU  - K. V
+PY  - 2025
+KW  - Renewable energy sources
+KW  - Visualization
+KW  - Solar energy
+KW  - Voltage
+KW  - Pulse width modulation
+KW  - Supercapacitors
+KW  - Batteries
+KW  - Reliability
+KW  - Voltage control
+KW  - Transient analysis
+KW  - Solar PV Panel
+KW  - Ultra-Capacitor
+KW  - Modified SEPIC Converter
+KW  - Battery
+KW  - load
+KW  - Voltage regulator
+KW  - Pulse width modulation
+DO  - 10.1109/ICSADL65848.2025.10933081
+JO  - 2025 4th International Conference on Sentiment Analysis and Deep Learning (ICSADL)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 4th International Conference on Sentiment Analysis and Deep Learning (ICSADL)
+Y1  - 18-20 Feb. 2025
+AB  - In current renewable energy systems, effective power conversion is critical for making the most of the energy supplied by solar panels. This research introduces a new high-gain Modified Single-Ended Primary Inductor Converter (SEPIC) configuration that is specifically tailored for use with electric car batteries. The suggested system includes an ultracapacitor for energy storage stabilisation, a solar photovoltaic (PV) panel as the major source of energy, & a Low Power Point Tracking (LPPT) algorithm managed by a PIC16F887 microcontroller. The system's goal is to ensure a stable and effective power transfer from the photovoltaic cells to the load while also charging the batteries. With the addition of a Pulse Width Modulation (PWM) approach, the redesigned SEPIC converter is fine-tuned for excellent efficiency and steady output voltage. This arrangement provides an improved electrical conversion solution for renewable energy-based systems, especially in electric vehicle applications where high gain and dependable performance are required.
+ER  - 
+
+TY  - CONF
+TI  - UStEMG: an Ultrasound Transparent Tattoo-based sEMG System for Unobtrusive Parallel Acquisitions of Muscle Electro-mechanics
+T2  - 2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+SP  - 7077
+EP  - 7082
+AU  - C. Leitner
+AU  - S. Benatti
+AU  - K. Keller
+AU  - A. Cossettini
+AU  - V. Kartsch
+AU  - H. Penasso
+AU  - L. Benini
+AU  - F. Greco
+AU  - C. Baumgartner
+PY  - 2021
+KW  - Electrodes
+KW  - Motor drives
+KW  - Ultrasonic imaging
+KW  - Machine learning
+KW  - Muscles
+KW  - Brain modeling
+KW  - Skin
+DO  - 10.1109/EMBC46164.2021.9630034
+JO  - 2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+IS  - 
+SN  - 2694-0604
+VO  - 
+VL  - 
+JA  - 2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+Y1  - 1-5 Nov. 2021
+AB  - Human machine interfaces follow machine learning approaches to interpret muscles states, mainly from electrical signals. These signals are easy to collect with tiny devices, on tight power budgets, interfaced closely to the human skin. However, natural movement behavior is not only determined by muscle activation, but it depends on an orchestration of several subsystems, including the instantaneous length of muscle fibers, typically inspected by means of ultrasound (US) imaging systems. This work shows for the first time an ultra-lightweight (7 g) electromyography (sEMG) system transparent to ultrasound, which enables the simultaneous acquisition of sEMG and US signals from the same location. The system is based on ultrathin and skin-conformable temporary tattoo electrodes (TTE) made of printed conducting polymer, connected to a tiny, parallel-ultra-low power acquisition platform (BioWolf). US phantom images recorded with the TTE had mean axial and lateral resolutions of 0.90±0.02 mm and 1.058±0.005 mm, respectively. The root mean squares for sEMG signals recorded with the US during biceps contractions were at 57±10 µV and mean frequencies were at 92±1 Hz. We show that neither ultrasound images nor electromyographic signals are significantly altered during parallel and synchronized operation.Clinical relevance— Modern prosthetic engineering concepts use interfaces connected to muscles or nerves and employ machine learning models to infer on natural movement behavior of amputated limbs. However, relying only on a single data source (e.g., electromyography) reduces the quality of a fine-grained motor control. To address this limitation, we propose a new and unobtrusive device capable of capturing the electrical and mechanical behavior of muscles in a parallel and synchronized fashion. This device can support the development of new prosthetic control and design concepts, further supporting clinical movement science in the configuration of better simulation models.
+ER  - 
+
+TY  - JOUR
+TI  - Computational Cost and Implementation Analysis of a Wavelet-Based Edge Computing Method for Energy-Harvesting Industrial IoT Sensors
+T2  - IEEE Access
+SP  - 193607
+EP  - 193621
+AU  - J. Konecny
+AU  - J. Choutka
+AU  - R. Hercik
+AU  - J. Koziorek
+AU  - D. Navikas
+AU  - D. Andriukaitis
+AU  - M. Prauzek
+PY  - 2024
+KW  - Industrial Internet of Things
+KW  - Energy harvesting
+KW  - Data compression
+KW  - Optimization
+KW  - Image coding
+KW  - Reviews
+KW  - Monitoring
+KW  - Vibrations
+KW  - Image reconstruction
+KW  - Edge computing
+KW  - Edge computing
+KW  - energy harvesting
+KW  - Industrial Internet of Things
+KW  - implementation optimization
+KW  - wavelet transform
+DO  - 10.1109/ACCESS.2024.3519715
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 12
+VL  - 12
+JA  - IEEE Access
+Y1  - 2024
+AB  - The rapid advancement of Industrial Internet of Things (IIoT) has heightened the need for efficient data processing and transmission, particularly in energy-constrained environments. This study introduces a novel wavelet-based edge computing methodology designed specifically for low-power IIoT sensors using energy harvesting. Unlike existing implementations that rely on computationally complex instructions, this approach optimizes the wavelet transform (WT) for resource-limited microcontrollers (MCUs) without sacrificing data quality. By leveraging a lightweight assembly-level WT implementation, the proposed solution significantly reduces computational costs and energy consumption. A comprehensive analysis performed on ARM Cortex-M7 MCU on an industrial vibration dataset demonstrates energy savings of assembly language (ASM) up to 87% with discrete wavelet transforms (DWT) and 32.1% with fast wavelet transforms (FWT), compared to C-based implementations. This work is distinct in its ability to dynamically adjust data transmission levels based on available energy, ensuring robust operation in batteryless IIoT environments. Moreover, the method offers flexibility in signal reconstruction, supporting scalable compression ratios and facilitating long-term predictive maintenance applications, making it a pioneering step in sustainable industrial monitoring.
+ER  - 
+
+TY  - CONF
+TI  - A Sustainable IoT-Based Smart System for Mushroom Cultivation Using Fuzzy Logic and Predictive Control
+T2  - 2025 IEEE 8th International Conference on Electrical, Control and Computer Engineering (InECCE)
+SP  - 362
+EP  - 367
+AU  - K. A. Kamaruzzaman
+AU  - R. M. Ramli
+AU  - A. A. Ahmad
+PY  - 2025
+KW  - Fuzzy logic
+KW  - Smart agriculture
+KW  - Temperature sensors
+KW  - Manuals
+KW  - Humidity
+KW  - Real-time systems
+KW  - Mobile applications
+KW  - Predictive analytics
+KW  - Water resources
+KW  - Predictive control
+KW  - Mushroom
+KW  - IoT
+KW  - Fuzzy Logic
+KW  - Predictive Control
+KW  - Smart Agriculture
+KW  - SMHS
+DO  - 10.1109/InECCE64959.2025.11151098
+JO  - 2025 IEEE 8th International Conference on Electrical, Control and Computer Engineering (InECCE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE 8th International Conference on Electrical, Control and Computer Engineering (InECCE)
+Y1  - 27-28 Aug. 2025
+AB  - This paper presents the design and implementation of a Sustainable Mushroom House System (SMHS), an IoT-enabled smart farming framework developed to optimize mushroom cultivation using fuzzy logic and predictive control. The primary objective of this system is to create a cost-effective, scalable, and energy-efficient solution for maintaining ideal environmental conditions in mushroom houses with minimal human intervention. The SMHS architecture consists of three main modules: (i) a smart control panel that functions as a centralized gateway, (ii) a sensor system for real-time environmental monitoring, and (iii) a mobile application for remote access and manual overrides. The system integrates sensors (SCD30 and DHT22), actuators (fans and misting systems), and a Raspberry Pi 3B+ microcontroller to manage temperature, humidity, and $\text{CO}_{2}$ levels. Sensor data is analyzed and visualized on the ThingSpeak platform, while control actions are executed through fuzzy logic and predictive analytics. Real-time alerts and manual controls are accessible via the Blynk mobile app. The predictive module enhances decision-making by forecasting environmental changes, ensuring proactive control. Field deployment over four months demonstrated the system's effectiveness: temperature was maintained within $\pm 0.5^{\circ} \mathrm{C}$ and humidity within $\pm 2 \%$, resulting in a 30% reduction in water usage and a 20% decrease in energy consumption compared to manual systems. These results highlight the system's potential to advance smart agriculture by increasing yield quality, reducing resource consumption, and enhancing automation. Future work will focus on scaling the system for commercial farms, improving adaptability using machine learning to refine fuzzy rules. It will also integrate renewable energy and AI-based crop health assessment using computer vision. The SMHS framework sets a foundation for intelligent, sustainable mushroom farming and broader smart agricultural applications.
+ER  - 
+
+TY  - CONF
+TI  - Open-Source and Low-Cost Embedded System for Frequency Domain Acoustic Monitoring
+T2  - 2025 9th International Symposium on Instrumentation Systems, Circuits and Transducers (INSCIT)
+SP  - 1
+EP  - 6
+AU  - E. C. Oliveira
+AU  - B. S. Masiero
+AU  - F. Fruett
+PY  - 2025
+KW  - Embedded systems
+KW  - Transducers
+KW  - Fast Fourier transforms
+KW  - Frequency-domain analysis
+KW  - Acoustics
+KW  - Real-time systems
+KW  - Monitoring
+KW  - Spectral analysis
+KW  - Anomaly detection
+KW  - Predictive maintenance
+KW  - Anomaly Detection
+KW  - Signal Processing
+KW  - Spectral Analysis
+KW  - Acoustic Monitoring
+KW  - Embedded Systems
+KW  - Open-Source Hardware
+KW  - Predictive Maintenance
+KW  - Frequency Domain
+DO  - 10.1109/INSCIT66472.2025.11181041
+JO  - 2025 9th International Symposium on Instrumentation Systems, Circuits and Transducers (INSCIT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 9th International Symposium on Instrumentation Systems, Circuits and Transducers (INSCIT)
+Y1  - 25-29 Aug. 2025
+AB  - Acoustic signal analysis plays a fundamental role in predictive maintenance for industrial environments, as it enables non-invasive and continuous machine monitoring. This paper proposes a low-cost, low-power embedded system for real-time acquisition and spectral analysis of acoustic signals. The prototype uses the BitDogLab platform, an open-source educational board developed to teach electronics, programming, and embedded systems. Acoustic signals are captured via an onboard analog microphone, processed using a Hamming window and Fast Fourier Transform (FFT), and display the resulting frequency spectrum on an integrated OLED screen. Designed for flexibility and accessibility, the system enables users to perform signal processing directly on the embedded device without the need for external computing resources. As a proof of concept, the tool was used to detect spectral anomalies in the acoustic signals of a rotary machine with a planetary gear, demonstrating its practical applicability in predictive maintenance scenarios. The results highlight the system’s potential as an affordable and versatile platform for signal processing education, experimentation, and real-world applications such as anomaly detection.
+ER  - 
+
+TY  - CONF
+TI  - A Novel IoT-Based River and Estuary Monitoring System for Salinity Intrusion Early Warning
+T2  - 2025 IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)
+SP  - 94
+EP  - 99
+AU  - T. T. Van
+AU  - K. T. Chi
+AU  - D. B. Viet
+AU  - Q. T. Minh
+AU  - H. T. Manh
+AU  - N. D. Tan
+PY  - 2025
+KW  - Accuracy
+KW  - Salinity (geophysical)
+KW  - Estuaries
+KW  - Prediction algorithms
+KW  - Real-time systems
+KW  - Rivers
+KW  - Delays
+KW  - Environmental monitoring
+KW  - Monitoring
+KW  - Water resources
+KW  - IoT
+KW  - Salinity Intrusion
+KW  - River Monitoring
+KW  - Environmental Sensors
+KW  - Early Warning System
+DO  - 10.1109/IAICT65714.2025.11100683
+JO  - 2025 IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)
+IS  - 
+SN  - 2834-8249
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)
+Y1  - 3-5 July 2025
+AB  - This paper proposes an advanced Internet of Things (IoT)-based monitoring system designed to detect and provide early warnings of salinity intrusion in river and estuary environments. The system integrates cutting-edge salinity and temperature sensors, ESP32 microcontrollers, and the MQTT communication protocol to ensure real-time data collection and remote monitoring. The proposed architecture enhances traditional monitoring systems by enabling wireless communication, automated data processing, and user-friendly alert notifications via Telegram. Performance evaluation demonstrates the system’s effectiveness in providing accurate and timely salinity intrusion warnings, making it a valuable tool for environmental monitoring and disaster prevention. The experimental results indicate that the system achieves a salinity measurement accuracy of ± 0.5 ppt, with a response time of less than 10 seconds. The real-time data transmission via MQTT ensures stable communication with an average latency of 200 ms. The power consumption analysis reveals that the system operates efficiently with an average power usage of 2.5 W, allowing for extended field deployment. Comparative analysis with conventional monitoring methods highlights a $40 \%$ improvement in early warning accuracy and a $50 \%$ reduction in data transmission delays. These findings confirm the feasibility and reliability of the proposed system for large-scale environmental monitoring applications.
+ER  - 
+
+TY  - CONF
+TI  - ECG Signal Acquisition Module:Innovative Solutions for Cardiac Monitoring
+T2  - 2025 IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON)
+SP  - 789
+EP  - 792
+AU  - A. A. Rafi
+AU  - R. Biswas
+AU  - M. Moznuzzaman
+PY  - 2025
+KW  - Electrocardiography
+KW  - Modules (abstract algebra)
+KW  - Monitoring
+KW  - Noise
+KW  - Signal to noise ratio
+KW  - Printing
+KW  - Filtering
+KW  - Visualization
+KW  - Accuracy
+KW  - Electrodes
+KW  - ECG signal acquisition
+KW  - ECG signal processing
+KW  - CVDs
+KW  - AD8232
+KW  - Arduino UNO
+KW  - cardiac monitoring
+DO  - 10.1109/SPICSCON69221.2025.11504268
+JO  - 2025 IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON)
+Y1  - 21-22 Nov. 2025
+AB  - Electrocardiogram (ECG) signal acquisition is fundamental to cardiac health monitoring and diagnosis. This paper presents the design and implementation of an innovative ECG signal acquisition module optimized for real-time, low-noise, and high-fidelity cardiac monitoring applications. The proposed system integrates advanced analog front-end circuitry with efficient digital signal processing techniques to ensure accurate detection of subtle cardiac events. A low-power microcontroller based interface that enables portability and seamless data transmission for remote healthcare solutions. Extensive testing on simulated and real patient data demonstrates the module’s reliability, noise immunity and compliance with biomedical signal standards. This work aims to contribute to the development of compact, cost-effective and scalable ECG monitoring systems for modern healthcare environments.
+ER  - 
+
+TY  - CONF
+TI  - LATON: A Quantum-Resilient Unified Compression and Encryption Technique For IoT
+T2  - 2026 International Conference on Data Science, Machine Learning, and Intelligence (DataSciMI)
+SP  - 1
+EP  - 6
+AU  - K. F. Rafat
+PY  - 2026
+KW  - Tagging
+KW  - Security
+KW  - Printing
+KW  - Decoding
+KW  - Equations
+KW  - NIST
+KW  - Cryptography
+KW  - Internet of Things
+KW  - Algorithms
+KW  - Timing
+KW  - Latin square cryptography
+KW  - Quantum-resistant encoding
+KW  - Lightweight cryptography. Keyed transformation
+KW  - Modulo arithmetic
+DO  - 10.1109/DataSciMI67380.2026.11523974
+JO  - 2026 International Conference on Data Science, Machine Learning, and Intelligence (DataSciMI)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Data Science, Machine Learning, and Intelligence (DataSciMI)
+Y1  - 26-28 March 2026
+AB  - This paper presents LATON, a compression-encryption primitive that maps 3-bit inputs to 1-bit outputs using an 8 × 8 (3-bit) Latin square over ℤ8. The scheme achieves 3:1 bandwidth reduction while enabling perfect reconstruction for parties sharing a 256-hit master secret. For each 3-bit message block, a fresh 3-bit subkey is derived using a NIST SP 800-90A DRBG (CTR_DRBG with AES-256). With a subkey length equal to the message length, each ciphertext is equally likely for any plaintext. LATON operates at the presentation layer (Layer 6) and assumes a pre-shared key framework. Shannon’s source coding theorem, which presumes no decoder side information, does not apply, as LATON deliberately distributes two of three information bits through the key channel, a legitimate choice at Layer 6 where key material is presumed available. Exhaustive validation across all 64 possible (key, input) pairs confirms perfect reconstruction. By comparison with published implementations of lightweight ciphers (such as PRESENT at ~1,500 gates), we estimate LATON would require approximately 120 gate-equivalents in 65nm CMOS at 100 MHz, with 3-cycle latency, 1.67 pJ/bit energy, and 64-byte ROM. The 66% transmission reduction proportionally lowers radio energy consumption, the dominant power draw in IoT devices. Security derives from the 256-bit master secret and NIST-approved DRBG, consistent with Kerckhoffs’s principle. LATON is thus well-suited for ultra-low-power IoT applications requiring mathematically guaranteed reconstruction and bandwidth efficiency.
+ER  - 
+
+TY  - CONF
+TI  - FPGA Implementation of Q-RTS for Real-Time Swarm Intelligence Systems
+T2  - 2020 54th Asilomar Conference on Signals, Systems, and Computers
+SP  - 116
+EP  - 120
+AU  - G. C. Cardarilli
+AU  - L. Di Nunzio
+AU  - R. Fazzolari
+AU  - D. Giardino
+AU  - M. Matta
+AU  - A. Nannarelli
+AU  - M. Re
+AU  - S. Spanò
+PY  - 2020
+KW  - Measurement
+KW  - Computers
+KW  - Memory management
+KW  - Reinforcement learning
+KW  - Real-time systems
+KW  - Particle swarm optimization
+KW  - Field programmable gate arrays
+KW  - Machine Learning
+KW  - Q-Learning
+KW  - FPGA
+KW  - Accelerator Architecture
+KW  - Swarm Reinforement Learning
+KW  - Robotics
+DO  - 10.1109/IEEECONF51394.2020.9443368
+JO  - 2020 54th Asilomar Conference on Signals, Systems, and Computers
+IS  - 
+SN  - 2576-2303
+VO  - 
+VL  - 
+JA  - 2020 54th Asilomar Conference on Signals, Systems, and Computers
+Y1  - 1-4 Nov. 2020
+AB  - We propose an architectural blueprint to implement Q-RTS, Q-Learning Real-Time Swarm Reinforcement Learning algorithm, on FPGA. The design solution is built on FPGA-based Centralized RL Processing Units (CRLPU). A CRLPU processes local and global state-action matrices and exchanges information frames with low-power Microcontroller-based Agents. The novel architecture implementation, for up to 32 Agents with up to 512 states, on a Xilinx Ultrascale device shows low resource requirements in terms of CLB (7%) and memory (2% FF and 22% BRAM). Performance metrics show that the required energy per generated action is always lower than 1 µJ.
+ER  - 
+
+TY  - CONF
+TI  - Error-latency Trade-off for Asynchronous Stochastic Computing with ΣΔ Streams for the IoT
+T2  - 2019 32nd IEEE International System-on-Chip Conference (SOCC)
+SP  - 97
+EP  - 102
+AU  - P. Gonzalez-Guerrero
+AU  - S. G. Wilson
+AU  - M. R. Stan
+PY  - 2019
+KW  - Energy consumption
+KW  - Computational modeling
+KW  - Stochastic processes
+KW  - Logic gates
+KW  - Foundries
+KW  - System-on-chip
+KW  - Sensors
+KW  - Integrated circuit modeling
+KW  - Standards
+KW  - Next generation networking
+DO  - 10.1109/SOCC46988.2019.1570548453
+JO  - 2019 32nd IEEE International System-on-Chip Conference (SOCC)
+IS  - 
+SN  - 2164-1706
+VO  - 
+VL  - 
+JA  - 2019 32nd IEEE International System-on-Chip Conference (SOCC)
+Y1  - 3-6 Sept. 2019
+AB  - Asynchronous stochastic computing (ASC) using continuous-time-asynchronous $\Sigma\Delta$ modulators $(\mathrm{S}\mathrm{C}-\mathrm{A}\Sigma\Delta \mathrm{M})$ has the potential to enable ultra-low-power, on-node machine learning algorithms for the next generation of sensors for the Internet of Things $(\mathrm{I}\mathrm{o}\mathrm{T})$. Similar to synchronous stochastic computing $(\mathrm{S}\mathrm{S}\mathrm{C}^{\mathrm{I}})$1, in $\mathrm{S}\mathrm{C}-\mathrm{A}\Sigma\Delta \mathrm{M}$ complex processing units can be implemented with simple gates because numbers are represented with streams. For example a multiplier is implemented with a XNOR gate, yielding savings in power and area of 90% compared with the typical binary approach. Previous work demonstrated that $\mathrm{S}\mathrm{C}-\mathrm{A}\Sigma\Delta \mathrm{M}$ leverages SSC advantages and addresses its drawbacks, achieving significant savings in energy, power and latency. In this work, we study a theoretical model to determine the fundamental limits of accuracy and computing time for SC- $\mathrm{A}\Sigma\Delta \mathrm{M}$. Since the $\Sigma\Delta$ streams are periodic the final computing error is non-zero and depends on the period of the input streams. We validate our theoretical model with Spice-level simulations and evaluate the power and energy consumption using a standard FinFetlX2 technology for two cases: 1) multiplication and 2) gamma correction, an image processing algorithm. Our work determines circuit design guidelines for $\mathrm{S}\mathrm{C}-\mathrm{A}\Sigma\Delta \mathrm{M}$ and shows that multiplication with $\mathrm{S}\mathrm{C}-\mathrm{A}\Sigma\Delta \mathrm{M}$ requires at least 6X less time than SSC. The latency reduction and novel architecture positively impacts the overall energy consumption in the $\mathrm{I}\mathrm{o}\mathrm{T}$ node, enabling savings in energy of 79% compared with the binary approach.1SC is by definition a synchronous approach, thus we use SSC to differentiate it from asynchronous stochastic computing2In modern technologies the node number does not refer to any one feature in the process, and foundries use slightly different conventions; we use lx to denote the 14/16nm FinFET nodes offered by the foundry.
+ER  - 
+
+TY  - CONF
+TI  - Lightweight Pig Face Detection Method Based on Improved YOLOv8
+T2  - 2023 13th International Conference on Information Science and Technology (ICIST)
+SP  - 259
+EP  - 266
+AU  - Z. Wang
+AU  - X. Luo
+AU  - F. Li
+AU  - X. Zhu
+PY  - 2023
+KW  - Solid modeling
+KW  - Convolution
+KW  - Face recognition
+KW  - Computational modeling
+KW  - Stability criteria
+KW  - Object detection
+KW  - Predictive models
+KW  - Deep learning
+KW  - Image processing
+KW  - Pig face detection
+KW  - Lightweight
+KW  - YOLOv8
+DO  - 10.1109/ICIST59754.2023.10367064
+JO  - 2023 13th International Conference on Information Science and Technology (ICIST)
+IS  - 
+SN  - 2573-3311
+VO  - 
+VL  - 
+JA  - 2023 13th International Conference on Information Science and Technology (ICIST)
+Y1  - 8-14 Dec. 2023
+AB  - With the increasing scale of pig farming and the frequent occurrence of swine fever, effective management of farms and individual identification of pigs have become crucial challenges in the pig farming industry. Facial recognition of pigs has been widely researched in recent years, however, The effect of pig face recognition in practical application is not good. Collaborating with real pig farms, we found that the main problems were the lack of accuracy and processing speed in the detection of pig face images, the inaccuracy of prediction box, and the inability of low-power devices such as mobile phones and embedded devices to run large-scale models. To address these challenges, we proposes a lightweight pig face detection method based on improved YOLOv8. The method mainly uses YOLOv8 and incorporates an Inverted Residual Mobile Block (iRMB) to enhance the backbone network, striking a balance between lightweight design and detection accuracy. For the relatively complex dual-branch detection head in YOLOv8, we propose a channel-grouped multi-scale convolution method, Four-Level Convolution (FLConv), and propose a single-path shared parameter detection head, Shared Parameter head (SPHead), to reduce the computation of the model. To enhance prediction box accuracy, we replace the CIoU loss function with the MPDIoU loss function, which better improves the accuracy of bounding box regression. Our approach features a very small number of parameters and computations while achieving high accuracy and stability. Tested on a self-built pig face dataset, our method, compared to the most lightweight YOLOv8 model, YOLOv8n, while the mAP index increased by 0.2%, the number of parameters decreased by 17.0 % and the calculation volume decreased by 38.2 %.
+ER  - 
+
+TY  - CONF
+TI  - Vital Vest: Smart Wearable for Monitoring Construction Worker Health in Harsh Environments
+T2  - 2024 International Conference on Sustainable Communication Networks and Application (ICSCNA)
+SP  - 1748
+EP  - 1754
+AU  - K. More
+AU  - K. Mane
+AU  - M. Mane
+AU  - R. Mane
+AU  - S. Mane
+AU  - M. Bhojane
+PY  - 2024
+KW  - Wireless communication
+KW  - Temperature sensors
+KW  - Heart rate
+KW  - Wireless sensor networks
+KW  - Body area networks
+KW  - Real-time systems
+KW  - Safety
+KW  - Internet of Things
+KW  - Biomedical monitoring
+KW  - Monitoring
+KW  - IoT
+KW  - WBAN (Wireless Body Area Network)
+KW  - MPPT
+KW  - GSM
+KW  - VHMS
+KW  - Health Monitoring
+DO  - 10.1109/ICSCNA63714.2024.10864183
+JO  - 2024 International Conference on Sustainable Communication Networks and Application (ICSCNA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 International Conference on Sustainable Communication Networks and Application (ICSCNA)
+Y1  - 11-13 Dec. 2024
+AB  - This study introduces Vital Vest, an affordable smart wearable that uses Wireless Body Area Networks (WBAN) and Internet of Things (IoT) technologies to improve construction workers' safety in challenging conditions. The system, which costs about ₹400, incorporates sensors like the MPU-6050 Gyroscope and Pulse Oximeter 30102 into a wearable jacket. It allows for continuous monitoring by gathering health parameters in real time, such as body temperature, heart rate, SpO2 levels, and activity patterns. Through IoT-based connectivity, detected anomalies send out alerts to relevant parties, guaranteeing prompt interventions. The suggested system can be implemented on microcontrollers such as the ESP8266 since it is optimized for low computational cost and energy efficiency. With constant time (O(1)) fall detection methods and linear operations (O(n)) for heart rate and SpO2 computations, the model's computational complexity is minimal. Blynk-based communication has low networking overhead, ensuring responsiveness in real time. Effective sensor setups and recurring adjustment methods are used to handle issues including calibration, energy usage, and data processing. Vital Vest seeks to address real-world issues in IoT-based wearable technology while enhancing workplace safety by emphasizing cost-effectiveness, deployment simplicity, and operational effectiveness. The potential for expanding this solution to larger industrial applications while maintaining usability and safety is further highlighted by advancements in sensor integration and WBAN connectivity.
+ER  - 
+
+TY  - CONF
+TI  - IoT based Monitoring of Mushroom
+T2  - 2023 International Conference on Sustainable Computing and Data Communication Systems (ICSCDS)
+SP  - 1171
+EP  - 1174
+AU  - J. L. Eben
+AU  - C. Kaur
+AU  - M. T. Thelly
+AU  - Parimita
+PY  - 2023
+KW  - Temperature measurement
+KW  - Temperature sensors
+KW  - Wireless communication
+KW  - Temperature distribution
+KW  - Wireless sensor networks
+KW  - Soil moisture
+KW  - Crops
+KW  - Mushroom farming
+KW  - Environmental Monitoring
+KW  - Regulating system
+KW  - Ecological conditions
+KW  - IoT
+KW  - Machine learning
+DO  - 10.1109/ICSCDS56580.2023.10104815
+JO  - 2023 International Conference on Sustainable Computing and Data Communication Systems (ICSCDS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2023 International Conference on Sustainable Computing and Data Communication Systems (ICSCDS)
+Y1  - 23-25 March 2023
+AB  - Most of India’s population relies on farming for their livelihood. Every year brings new advances in agricultural technology. The use of wireless sensors in contemporary agriculture is crucial. The employment of wireless sensors across a wide range of agricultural applications has a profoundly favourable effect on crop productivity and economic efficiency. The mushroom business is still relatively young and modest compared to other sectors of India’s agricultural market. The white button mushroom is India’s most commercially significant fungus and is a global favourite. It may be grown anywhere with a suitable climate and soil, but most of the world’s supply comes from North India in the winter. For mycelia to flourish, the ideal temperature range is between 22 and 25 degrees Celsius. In contrast, the sweet spot for developing fruit bodies is between 14 and 18 degrees Celsius with high relative humidity. Equipment for maintaining a steady temperature and pasteurising the mushrooms, should be present in the rooms used for growing. The primary objective of this study is to automate the mushroom production plant and keep track of the crop room’s environmental state to reduce the amount of human care required for the mushroom plant. The Internet of Things has also modernized agriculture industries, creating an environmental monitoring and regulating system that is used in the mushroom farm in this work. Using the Speak internet platform, users may monitor ecological conditions in a mushroom farm on their Android mobile, including the ambient temperature, relative humidity, carbon dioxide level, and light intensity. The Arduino prototype platform is employed as the sensors station’s controller, ensuring that the plant parameters are within the user-specified range. Using a pair of low-power ESP8266 as Wi-Fi modems, the current parameter status is relayed to a distant monitoring station. The integrated Arduino uses the programming environment to write the controller’s code in the Arduino programming language, run debugging and compilation processes, and finally burn the code onto the microcontroller (IDE).
+ER  - 
+
+TY  - CONF
+TI  - Noise-Aware and Lightweight LSTM for Keyword Spotting Applications
+T2  - 2022 19th International SoC Design Conference (ISOCC)
+SP  - 135
+EP  - 136
+AU  - Y. Wang
+AU  - Y. S. Chong
+AU  - W. L. Goh
+AU  - A. T. Do
+PY  - 2022
+KW  - Semiconductor device modeling
+KW  - Performance evaluation
+KW  - Adaptation models
+KW  - White noise
+KW  - Robustness
+KW  - Noise robustness
+KW  - Noise measurement
+DO  - 10.1109/ISOCC56007.2022.10031559
+JO  - 2022 19th International SoC Design Conference (ISOCC)
+IS  - 
+SN  - 2163-9612
+VO  - 
+VL  - 
+JA  - 2022 19th International SoC Design Conference (ISOCC)
+Y1  - 19-22 Oct. 2022
+AB  - Keyword spotting (KWS) becomes increasingly prominent in voice-enabled IoT devices. To attain high KWS accuracy, neural network (NN) algorithm is commonly used in existing works which focus on developing NN-based ultra-low power KWS to support always-on feature but do not consider the performance under noisy environments. Thus, this work proposes a noise-robust, lightweight and accurate KWS. A long short term memory (LSTM) network is trained from scratch to adapt to different noisy scenarios. The proposed LSTM model is further pruned and quantized to reduce model size while achieving accuracy of over 75.4% for white noise with signal-tonoise ratio (SNR) from -5 dB to 20 dB. The final LSTM model is mapped to a hardware accelerator synthesized using a 40-nm CMOS technology, consuming only $1.7\mu \mathrm{W}$ at 0.6V.
+ER  - 
+
+TY  - CONF
+TI  - EcoGrow: IoT-Based Smart Plant Monitoring System
+T2  - 2025 IEEE DELCON - International Conference on Recent Smart Technologies in Engineering for Sustainable Development
+SP  - 1
+EP  - 7
+AU  - B. Mehta
+AU  - C. Khurana
+AU  - V. Grover
+AU  - K. Verma
+PY  - 2025
+KW  - Temperature sensors
+KW  - Temperature measurement
+KW  - Irrigation
+KW  - Soil moisture
+KW  - Motion detection
+KW  - Sensor systems
+KW  - Internet of Things
+KW  - Sustainable development
+KW  - Monitoring
+KW  - Intelligent sensors
+KW  - Smart Agriculture
+KW  - IoT
+KW  - PIR Motion Detection
+KW  - Automated Irrigation
+KW  - Sustainable Farming
+DO  - 10.1109/DELCON68055.2025.11399858
+JO  - 2025 IEEE DELCON - International Conference on Recent Smart Technologies in Engineering for Sustainable Development
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE DELCON - International Conference on Recent Smart Technologies in Engineering for Sustainable Development
+Y1  - 31 Oct.-2 Nov. 2025
+AB  - Traditional plant monitoring systems are time-consuming and error-prone, causing wastage of resources and loss of plant health. EcoGrow is a smart Internet of Things plant monitoring system that solves the problem using a series of sensors, actuators, microcontrollers. It constantly monitors environment parameters like soil moisture, temperature, light intensity. As a result of low moisture, the system automatically changes to drip irrigation. A plastic sheet is rolled over the plant under direct sunlight to shade the plant. A PIR (Passive Infrared) motion sensor is also incorporated to detect the intrusion of pests or intrusions. Whenever it detects motion, an audible warning is produced to alert in time in order to save the plant. This system not only maximizes the use of resources and minimizes labor but also provides early detection of plant disease and pest infestation. With upcoming technologies like Artificial Intelligence (AI), Machine Learning (ML), the Internet of Things (IoT) as its power, EcoGrow maximizes predictive analysis, reduces wastage, facilitates energy-efficient, sustainable agriculture for home gardens and commercial agriculture.
+ER  - 
+
+TY  - CONF
+TI  - Continual Learning for Autonomous Robots: A Prototype-based Approach
+T2  - 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 13988
+EP  - 13995
+AU  - E. Hajizada
+AU  - B. Swaminathan
+AU  - Y. Sandamirskaya
+PY  - 2024
+KW  - Continuing education
+KW  - Neuromorphics
+KW  - Memory management
+KW  - Prototypes
+KW  - Training data
+KW  - Robot sensing systems
+KW  - Software
+KW  - Real-time systems
+KW  - System-on-chip
+KW  - Intelligent robots
+DO  - 10.1109/IROS58592.2024.10802683
+JO  - 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+IS  - 
+SN  - 2153-0866
+VO  - 
+VL  - 
+JA  - 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+Y1  - 14-18 Oct. 2024
+AB  - Humans and animals learn throughout their lives from limited amounts of sensed data, both with and without supervision. Autonomous, intelligent robots of the future are often expected to do the same. The existing continual learning (CL) methods are usually not directly applicable to robotic settings: they typically require buffering and a balanced replay of training data. A few-shot online continual learning (FS-OCL) setting has been proposed to address more realistic scenarios where robots must learn from a non-repeated sparse data stream. To enable truly autonomous life-long learning, an additional challenge of detecting novelties and learning new items without supervision needs to be addressed. We address this challenge with our new prototype-based approach called Continually Learning Prototypes (CLP). In addition to being capable of FS-OCL learning, CLP also detects novel objects and learns from them without supervision. To mitigate forgetting, CLP utilizes a novel metaplasticity mechanism that adapts the learning rate individually per prototype. CLP is rehearsal-free, hence does not require a memory buffer, and is compatible with neuromorphic hardware, characterized by ultra-low power consumption, real-time processing abilities, and on-chip learning. Indeed, we have open-sourced both the PyTorch implementation of CLP and a simpler version in the neuromorphic software framework Lava, targetting Intel’s neuromorphic chip Loihi 2. We evaluate CLP on a robotic vision dataset, OpenLORIS. In a low-instance FS-OCL scenario, CLP shows state-of-the-art results. In the open world, CLP detects novelties with superior precision and recall and learns features of the detected novel classes without supervision, achieving a strong baseline of 99% base class and 65%/76% (5-shot/10-shot) novel class accuracy.
+ER  - 
+
+TY  - JOUR
+TI  - Fundamental Thermal Limits on Data Retention in Low-Voltage CMOS Latches and SRAM
+T2  - IEEE Transactions on Device and Materials Reliability
+SP  - 488
+EP  - 497
+AU  - E. Rezaei
+AU  - M. Donato
+AU  - W. R. Patterson
+AU  - A. Zaslavsky
+AU  - R. I. Bahar
+PY  - 2020
+KW  - Random access memory
+KW  - Integrated circuit modeling
+KW  - Semiconductor device modeling
+KW  - Thermal noise
+KW  - Mathematical model
+KW  - Computational modeling
+KW  - Capacitance
+KW  - Thermal noise-induced errors
+KW  - subthreshold CMOS SRAM
+KW  - time-domain simulation
+DO  - 10.1109/TDMR.2020.2996627
+JO  - IEEE Transactions on Device and Materials Reliability
+IS  - 3
+SN  - 1558-2574
+VO  - 20
+VL  - 20
+JA  - IEEE Transactions on Device and Materials Reliability
+Y1  - Sept. 2020
+AB  - Ultra-low-power systems with substantial computing capacity require latches and SRAMs to operate at extremely low supply voltages. However, with aggressive technology scaling, reliability becomes a major challenge due to unavoidable process variations and the presence of multiple noise sources, including intrinsic thermal noise. This paper provides a quantitative measure of reliability by calculating the probability distribution function (PDF) of errors induced by thermal noise in latches and SRAMs operating in subthreshold conditions. Implemented in a novel simulation tool for thermal-noise analysis of CMOS circuits (STTACC), our algorithm uses a stochastic differential equation circuit model that preserves the proper Poissonian statistics for thermal-noise-driven current fluctuations in MOSFETs. Our probabilistic error model can handle error rate analysis for arrays of latches or full SRAMs on time scales from seconds to years without excessive computational overhead. We demonstrate that the time-to-error (TTE) statistics of subthreshold SRAMs obey log-normal distributions that depend on parameters such as node and device capacitance, device threshold variations and operating conditions of supply voltage and temperature. This makes it possible to quantitatively evaluate the asymptotic behavior of extremely rare error events that are inaccessible to standard SPICE-based simulations.
+ER  - 
+
+TY  - CONF
+TI  - Improving the Partial Product Tree Compression on Signed Radix-2m Parallel Multipliers
+T2  - 2020 18th IEEE International New Circuits and Systems Conference (NEWCAS)
+SP  - 182
+EP  - 185
+AU  - L. M. G. Rocha
+AU  - M. Macedo
+AU  - G. Paim
+AU  - E. Costa
+AU  - S. Bampi
+PY  - 2020
+KW  - Adders
+KW  - Optimization
+KW  - Power dissipation
+KW  - Computer architecture
+KW  - Digital signal processing
+KW  - Signal processing algorithms
+KW  - Standards
+KW  - Parallel multipliers
+KW  - Radix multiplier
+KW  - VLSI
+KW  - ASIC
+DO  - 10.1109/NEWCAS49341.2020.9159776
+JO  - 2020 18th IEEE International New Circuits and Systems Conference (NEWCAS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2020 18th IEEE International New Circuits and Systems Conference (NEWCAS)
+Y1  - 16-19 June 2020
+AB  - Arithmetic operations are intrinsic to any embedded devices, and they usually have a significant impact on the circuit speed, area, and power consumption. Applications like video processing, digital signal processing, machine learning, among others, rely heavily on multipliers to execute their algorithms. Radix-2mmultipliers have been reported as one of the most power-efficient circuits. However, their architecture has not been explored nor optimized to improve the circuit quality. This work proposed two sign extension optimization techniques for these multipliers, aiming for better power efficiency and a smaller area. The baseline radix-4 (m=2) multiplier and its optimized versions were synthesized in a commercial 65nm technology to evaluate their performance. Results show that the optimized versions achieve power efficiency gains from 16.4% up to 78.6%, with circuit area reduction up to 49.2%.
+ER  - 
+
+TY  - CONF
+TI  - ML-Driven Predictive Resource Allocation & Sensor Scheduling in IIoT-Enabled V2L Monitoring & Control via Multi-Nodal MQTT and Node-RED
+T2  - 2024 IEEE 2nd International Conference on Electrical, Automation and Computer Engineering (ICEACE)
+SP  - 140
+EP  - 147
+AU  - S. M. Ali
+AU  - M. S. Shahid
+PY  - 2024
+KW  - Industries
+KW  - Job shop scheduling
+KW  - Power quality
+KW  - Power system reliability
+KW  - Synchronization
+KW  - Internet of Things
+KW  - State of charge
+KW  - Resource management
+KW  - Phase locked loops
+KW  - Power harmonic filters
+KW  - Vehicle To Load (V2L)
+KW  - Energy Management System (EMS)
+KW  - State of the Charge (SOC)
+KW  - Industrial Internet of Things (IIoT)
+KW  - Message Queuing Telemetry Transport Protocol (MQTT)
+KW  - Dual Active Bridge (DAB)
+KW  - Phase Locked Loop (PLL)
+KW  - Electric Vehicle (EV)
+KW  - Sensor Networks
+KW  - Deep Learning (DL)
+DO  - 10.1109/ICEACE63551.2024.10898953
+JO  - 2024 IEEE 2nd International Conference on Electrical, Automation and Computer Engineering (ICEACE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 IEEE 2nd International Conference on Electrical, Automation and Computer Engineering (ICEACE)
+Y1  - 29-31 Dec. 2024
+AB  - The work presents the use of Electric Vehicles (EVs) as a backup to support a house during peak hours. Although EVs can be integrated through various schemes such as V2G, V2X and V2V, this research paper focuses on the design and analysis of V2L along with the integration of Internet of Things (IoT), making it an energy efficient solution for industries to remotely monitor their utilities by integrating intelligent sensors and IoT technologies. Our work considers the development of a DAB converter, synchronization through phase lock loop (PLL), and improvement of power quality through an LCL filter by reducing the THD of the system, while our system facilitates real-time monitoring by integrating sensor nodes equipped with IoT-specialized microcontrollers. Our aim is to develop cost-effective and scalable solutions in industrial monitoring that contribute to the thriving of industries in the era of Industry 4.0.
+ER  - 
+
+TY  - CONF
+TI  - Robust Joint Optimization for Multi-Cell Backscatter Communication System: A Deep Reinforcement Learning Approach
+T2  - 2024 16th International Conference on Wireless Communications and Signal Processing (WCSP)
+SP  - 1241
+EP  - 1246
+AU  - Y. Lei
+AU  - C. Du
+AU  - M. Yang
+AU  - J. Guo
+AU  - M. Zeng
+PY  - 2024
+KW  - Training
+KW  - Performance evaluation
+KW  - Wireless communication
+KW  - Signal processing algorithms
+KW  - Robustness
+KW  - Reflection coefficient
+KW  - Resource management
+KW  - Optimization
+KW  - Phase distortion
+KW  - Backscatter
+KW  - Backscatter communication
+KW  - joint optimization
+KW  - multi-cell interference
+KW  - imperfect channel state information
+KW  - multi-agent parametrized deep Q-network
+DO  - 10.1109/WCSP62071.2024.10827546
+JO  - 2024 16th International Conference on Wireless Communications and Signal Processing (WCSP)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 16th International Conference on Wireless Communications and Signal Processing (WCSP)
+Y1  - 24-26 Oct. 2024
+AB  - Backscatter communication(BackCom) has emerged as an ultra-low power technology that enables battery-free devices for various Internet of Things scenarios. To improve the network performance, the resource allocation is important; however, most of prior works developed the strategy under the ideal case, i.e., the channel state information (CSI) is perfect, which can worsen the performance. Hence, in this paper, we investigate the robust resource allocation for a multi-cell BackCom system, where the imperfect CSI is considered. To maximize the sum rate of the considered system, a robust deep reinforcement learning-based algorithm is developed by jointly optimizing spectrum allocation, the reflection coefficients of tags, and the transmit power of readers. Specifically, the original non-convex optimization problem is transformed into a Markov decision process. Then, to effectively handle the discrete-continuous hybrid action space, we propose a robust multi-agent parametrized deep Q-network (MAPDQN) algorithm, where the artificial distorted CSI is introduced during the training phase to compensate for the error of imperfect CSI. The numerical results demonstrate the effectiveness and robustness of our proposed algorithm.
+ER  - 
+
+TY  - CONF
+TI  - An IoT-Enabled Precision Agriculture Framework with Real-Time Environmental Monitoring and Automated Irrigation Control
+T2  - 2025 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
+SP  - 1307
+EP  - 1312
+AU  - R. R. Soni
+AU  - M. J. Patel
+AU  - A. P. Patel
+AU  - T. D. Shah
+AU  - S. Joshi
+PY  - 2025
+KW  - Smart agriculture
+KW  - Temperature measurement
+KW  - Temperature sensors
+KW  - Irrigation
+KW  - Rain
+KW  - Real-time systems
+KW  - Water pumps
+KW  - Internet of Things
+KW  - Environmental monitoring
+KW  - Wireless fidelity
+KW  - Smart farming
+KW  - ESP32
+KW  - IoT
+KW  - rain detection
+KW  - Automated irrigation
+KW  - PHP-MySQL
+DO  - 10.1109/ICoICI65217.2025.11254132
+JO  - 2025 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
+Y1  - 17-19 Sept. 2025
+AB  - This project showcases a smart farming system that is Wi-Fi capable and processes data in real time, using the ESP32 microcontroller for smart environmental monitoring and automatic, intelligent irrigation capabilities that gathers various key piece of information for IoT, including a DHT11 temperature and humidity sensor, an LDR measuring ambient light intensity, a soil moisture sensor that identifies the amount of water in the soil, and a rain detection sensor to monitor real-time rainfall. The smart farming system uses a relay module to control a water pump which automatically irrigates based on sensor readings. The sensors send data over Wi-Fi using the HTTP protocol to a MySQL database in the backend implemented in PHP. A web dashboard that is responsive visualizes the live sensor data, allows remote access for farmers and time-sensitive decisions. This design is focused on cost efficiency, simplicity, and total control at the hardware level instead of the complexity and uncertainty of AI-based systems. It is designed to be modular, scalable, and energy efficient specifically for rural or semi-urban small and medium farms. The system described demonstrates how to develop a viable smart farming infrastructure that has real-time reactive capabilities to environmental factors, using open-source micro-controllers, standard web technologies, and the core principles of the IoT.
+ER  - 
+
+TY  - CONF
+TI  - Lightweight Deep Reinforcement Learning Framework for Secure Dynamic Session Key Generation in LoRaWAN Networks
+T2  - 2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)
+SP  - 1
+EP  - 6
+AU  - T. Ashok
+AU  - S. Nagaraju
+PY  - 2025
+KW  - Resistance
+KW  - Performance evaluation
+KW  - IEEE 802.15 Standard
+KW  - Computer hacking
+KW  - LoRaWAN
+KW  - Deep reinforcement learning
+KW  - Real-time systems
+KW  - Blockchains
+KW  - Internet of Things
+KW  - Standards
+KW  - Deep reinforcement learning (DRL)
+KW  - session key management
+KW  - lightweight cryptography
+KW  - LoRaWAN
+DO  - 10.1109/ICBDS67396.2025.11379764
+JO  - 2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)
+Y1  - 30 Oct.-1 Nov. 2025
+AB  - Lightweight cryptographic constraints make it easy for someone to hack into a session or compromise a key. In this paper, we present DeepKey-LW, an innovative deep reinforcement learning (DRL)-based approach for secure, dynamic, and autonomous session key generation and establishment in LoRaWAN. DeepKey-LW doesn't use static pre-shared keys or old exchange protocols. Instead, it trains an agent to guess secure session keys on the fly based on the channel's characteristics, the device's behavior, and the environment's changing features. DeepKey-LW is better than traditional key establishment when it comes to being resistant to key exposure attacks, using less energy, and having less computational overhead. This makes it a good choice for ultra-low-power LoRaWAN nodes. The suggested framework follows the IEEE 802.15.4g and LoRaWAN 1.1 standards and is a step toward smart, self-healing IoT security.
+ER  - 
+
+TY  - CONF
+TI  - AI-Driven Multipoint Harness Inspection System
+T2  - 2026 International Conference on Visual Analytics and Data Visualization (ICVADV)
+SP  - 168
+EP  - 174
+AU  - S. B
+AU  - V. M
+AU  - Y. P
+AU  - C. K. S
+AU  - S. H. G
+AU  - J. R. S
+PY  - 2026
+KW  - Feeds
+KW  - Circuits
+KW  - Feedback
+KW  - Central Processing Unit
+KW  - Driver circuits
+KW  - Circuits and systems
+KW  - Electronic circuits
+KW  - Communication systems
+KW  - Internet
+KW  - Internet of Things
+KW  - Safety harness inspection
+KW  - Construction safety
+KW  - Real time monitoring
+KW  - Worker safety
+KW  - Wearable alert system
+KW  - Automated inspection
+KW  - Safety compliance
+DO  - 10.1109/ICVADV67766.2026.11470407
+JO  - 2026 International Conference on Visual Analytics and Data Visualization (ICVADV)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Visual Analytics and Data Visualization (ICVADV)
+Y1  - 24-26 Feb. 2026
+AB  - Falls from a height are still one of the major sources of accidents on construction, mining, and industrial work sites. Despite safety codes requiring harness use, helmet use, and fall protection equipment, non-compliance and misuse remain outstanding hazards. The Multipoint Harness Inspection System is a low-cost, portable, AI-based safety monitoring system introduced in this paper that is meant to provide real-time compliance with harness use. The system incorporates computer vision through a TensorFlow Lite image classification model, IoT hardware elements such as a buzzer, battery pack, buck converter, and battery management system, and edge computing on a Raspberry Pi 5. In contrast to cloud-based monitoring systems, the device is completely offline and has real-time detection and instant alerting at building construction sites. Through the integration of AI-powered harness detection with an ultra-low-power embedded platform, the system improves workplace safety.
+ER  - 
+
+TY  - CONF
+TI  - Can Photonic Computing be the Answer to Green and Sustainable Computing?
+T2  - 2019 Tenth International Green and Sustainable Computing Conference (IGSC)
+SP  - 1
+EP  - 1
+AU  - T. El-Ghazawi
+PY  - 2019
+KW  - Photonics
+KW  - Computer architecture
+KW  - Supercomputers
+KW  - Technological innovation
+KW  - Program processors
+KW  - Power demand
+KW  - Performance evaluation
+DO  - 10.1109/IGSC48788.2019.8957162
+JO  - 2019 Tenth International Green and Sustainable Computing Conference (IGSC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2019 Tenth International Green and Sustainable Computing Conference (IGSC)
+Y1  - 21-24 Oct. 2019
+AB  - For decades now, processing speed has been consistently rising. The top supercomputer, Summit, today, can perform 148,600 trillion calculations in one second (148.6 PF on LINPAC). Exascale supercomputers that can perform more than one million trillion (quintillion) calculations per second are planned for 2021. However, this smooth ride is almost over with the end of Moore’s Law and Dennard’s Scaling due to the increased power consumption and leakage. Scientists believe that we are reaching serious physical limits. Innovative ideas in device technology and architectures are a must for the next generation of computing. Photonic devices are characterized by their speed and ultra-low power. In this talk we examine the use of alternative Photonic computing architectures based on these devices, on the chip, to solve many critical science and engineering problems, including Partial Differential Equations (the basis for scientific and engineering simulations) and machine learning. We use this to examine the potential and progress needed to reap the full benefits of this technology and move it to becoming a main stream fast green computing alternative.
+ER  - 
+
+TY  - JOUR
+TI  - BCAuth: Physical Layer Enhanced Authentication and Attack Tracing for Backscatter Communications
+T2  - IEEE Transactions on Information Forensics and Security
+SP  - 2818
+EP  - 2834
+AU  - P. Wang
+AU  - Z. Yan
+AU  - K. Zeng
+PY  - 2022
+KW  - Authentication
+KW  - Security
+KW  - Physical layer
+KW  - Feature extraction
+KW  - Servers
+KW  - RF signals
+KW  - Backscatter
+KW  - Backscatter communication
+KW  - physical layer security
+KW  - device authentication
+KW  - attack detection
+KW  - positioning
+DO  - 10.1109/TIFS.2022.3195407
+JO  - IEEE Transactions on Information Forensics and Security
+IS  - 
+SN  - 1556-6021
+VO  - 17
+VL  - 17
+JA  - IEEE Transactions on Information Forensics and Security
+Y1  - 2022
+AB  - Backscatter communication (BC) enables ultra-low-power communications and allows devices to harvest energy simultaneously. But its practical deployment faces severe security threats caused by its nature of openness and broadcast. Authenticating backscatter devices (BDs) is treated as the first line of defense. However, complex cryptographic approaches are not desirable due to the limited computation capability of BDs. Existing physical layer authentication schemes cannot effectively support BD mobility, multiple attacker identification and attacker location tracing in an integrated way. To tackle these problems, this paper proposes BCAuth, a multi-stage authentication and attack tracing scheme based on the physical spatial information of BDs to realize enhanced BD authentication security for both static and mobile BDs. After initial authentication based on BD identity with its position information registration, preemptive authentication and re-authentication are performed according to spatial correlation of backscattered signal source locations associated with the BD. By exploiting clustering-based analysis on spacial information, BCAuth is capable of determining the number of attackers and localizing their positions. In addition, we propose a reciprocal channel-based method for BD re-authentication with better authentication performance than the clustering-based method for mobile BDs when the BDs is able to measure received signal strength (RSS), which also enables mutual authentication. We theoretically analyze BCAuth security and conduct extensive numerical simulations with various settings to show its desirable performance.
+ER  - 
+
+TY  - CONF
+TI  - Revers Engineering Rodometer With Optical Mouse Sensor, and IoT Enabled Solution
+T2  - 2025 IEEE 4th International Conference for Advancement in Technology (ICONAT)
+SP  - 1
+EP  - 11
+AU  - J. C. Patni
+AU  - V. K. H. S
+AU  - R. Kumar
+AU  - S. Wankhade
+AU  - P. Agrawal
+AU  - N. B. Bahadure
+PY  - 2025
+KW  - Optical design
+KW  - Optical feedback
+KW  - Estimation
+KW  - Robot sensing systems
+KW  - Optical imaging
+KW  - Adaptive optics
+KW  - Calibration
+KW  - Optical sensors
+KW  - Internet of Things
+KW  - Surface treatment
+KW  - Odometer
+KW  - Optical mouse sensor
+KW  - rodometer
+KW  - Internet of things
+KW  - IoT
+KW  - Displacement
+KW  - Distance
+DO  - 10.1109/ICONAT66879.2025.11362814
+JO  - 2025 IEEE 4th International Conference for Advancement in Technology (ICONAT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE 4th International Conference for Advancement in Technology (ICONAT)
+Y1  - 19-21 Sept. 2025
+AB  - Unlike earlier studies that utilize optical sensor data for image-based odometry or high-precision displacement estimation, this paper focuses on transforming a surface-relative sensor originally optimized for fast movement detection rather than accurate distance tracking or into a functional rodometer system. The methodology centers around the use of low-cost PS/2 optical mouse modules, which are inherently designed for velocity-based feedback and not for calibrated linear measurements. Through empirical testing, mathematical scaling, and the application of machine learning regression models, the sensor's raw output is interpreted and mapped to physical displacement without relying on external vision systems or mechanical encoders. A major portion of the research was carried out without laboratory equipment, driven by the motivation to build a functional and educational solution accessible to new developers. In addition to the sensing and estimation pipeline, the sensor system was integrated with microcontrollers for real-time data acquisition, positioning it as a low-power IoT-compatible module. This implementation supports future developers and learners aiming to incorporate motion sensing in mobile robotics or custom embedded systems, especially where modularity, affordability, and rapid deployment are essential.
+ER  - 
+
+TY  - CONF
+TI  - Design and Performance Analysis of a Tiny Water Propulsion Propeller Using CFD Simulation
+T2  - 2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA)
+SP  - 84
+EP  - 91
+AU  - V. G. Patil
+AU  - S. P. Mahajan
+AU  - S. Natu
+PY  - 2025
+KW  - Torque
+KW  - Accuracy
+KW  - Propellers
+KW  - Computational fluid dynamics
+KW  - Velocity control
+KW  - Propulsion
+KW  - Water conservation
+KW  - Predictive models
+KW  - Performance analysis
+KW  - Monitoring
+KW  - Propeller Design
+KW  - Computational Fluid Dynamics (CFD)
+KW  - Thrust and Torque Analysis
+KW  - Fluid Dynamics Simulation
+DO  - 10.1109/ICIRCA65293.2025.11089886
+JO  - 2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA)
+Y1  - 25-27 June 2025
+AB  - This research presents the design, computational simulation, and performance analysis of a compact water propulsion propeller, demonstrating the effectiveness of Computational Fluid Dynamics (CFD) in optimizing thrust and torque performance. The propeller, modelled in AutoCAD 3D with a 35° blade angle, was fabricated using ABS plastic for its lightweight and hydrodynamic efficiency and imported into ANSYS Workbench for detailed CFD analysis. A refined mesh generation strategy and an optimized turbulence model ($k-\omega$ SST) were employed to enhance simulation accuracy. The CFD analysis, conducted in ANSYS Fluent, evaluated key performance parameters, including thrust, torque, and rotational speed (RPM) under varying inlet velocities. The results confirmed stable thrust values between 0.56 N and 23.75 N and torque values between 5.30 Nm and 103.30 Nm, ensuring a balanced interaction of aerodynamic and hydrodynamic forces. The flow dynamics were characterized by calculating time period, pulse count, and frequency, further validating the propeller's stability. Residual analysis indicated strong convergence of momentum and energy equations, while further mesh refinement and turbulence modelling were suggested for improved mass conservation and predictive accuracy. A key practical innovation of this study is the potential application of the propeller in a water flow meter system. By integrating a Hall effect sensor and microcontroller, the rotational speed (RPM) can be converted into real-time water velocity measurements, offering a cost-effective, accurate, and energy-efficient solution for industrial, agricultural, and environmental water flow monitoring. Future research could explore advanced sensor calibration, machine learning-based flow prediction models, and experimental validation under different environmental conditions to enhance system reliability. This research establishes a CFD-based design framework for tiny water propulsion systems, paving the way for more efficient propeller designs in micro-hydro systems and water flow monitoring technologies. This work addresses the need for compact, low-power water propulsion systems for flow monitoring in agriculture, pipelines, and environmental channels where conventional systems are too large, powerintensive, or costly.
+ER  - 
+
+TY  - CONF
+TI  - IoT-Enabled Smart Helmet and Wearable System with Real-Time Sleep Monitoring, Alcohol Detection, and Emergency Alerting Using AI
+T2  - 2025 2nd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF)
+SP  - 1
+EP  - 9
+AU  - N. N. S
+AU  - K. S
+AU  - S. J
+AU  - A. S. P
+AU  - L. H. Mary
+PY  - 2025
+KW  - Head
+KW  - Tiny machine learning
+KW  - Estimation
+KW  - Real-time systems
+KW  - Safety
+KW  - Artificial intelligence
+KW  - Millimeter wave communication
+KW  - Biomedical monitoring
+KW  - Wearable devices
+KW  - Monitoring
+KW  - Smart helmet
+KW  - drowsiness detection
+KW  - ear-EEG
+KW  - PERCLOS
+KW  - mmWave respiration
+KW  - PPG-HRV
+KW  - lMU
+KW  - sensor fusion
+KW  - particle-Kalman filter
+KW  - self-supervised learning
+DO  - 10.1109/ICECONF65644.2025.11379501
+JO  - 2025 2nd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 2nd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF)
+Y1  - 9-10 Oct. 2025
+AB  - This paper has proposed an IoT -based smart beln and wearable device that has been able to carry out real-time sleep monitoring, alcohol detection, and emergency alerting based on AI. The hardware included ear-EEG, skin-EOG, visor NIR pupillometry, mmWave respiration, PPG-HRV and IMU motion sensing which were fused in a particle- Kalman hybrid filter using dynamic trust and outlier veto. A self-supervised, cross-modal encoder established driver-specific signatures of drowsiness, and estimation of alcohol utilized a combination of fuel-cell BrAC, lag-aligned trans dermal readings and VOC fingerprints, and drift compensation. Neursomorphic TinyML stack performed low-power inference; decisions augmented and explained by a neuro-symbolic reasoner. Personalized drowsiness classification performed with a mean accuracy of 98.6 (per- subject 97.6-99.0), AUC 0.992-0.999, and median micro-sleep detection latency 124 ms in controlled and on-road studies. Estimation of alcohol achieved the MAE 0.008-0.024 mg/L within the range of operation with sensitivity and specificity at least 95%. Telemetry supported 99.7% of mixed-path deliveries latencies Bounded and energy harvesting duty-cycling sustained SOS availability of 99.8 in realistic outdoor use-cases. Experimental results showed how multimodal sensing, principled fusion, and self-supervised personalization led to significant robustness compared to baseline approaches of a single sensor, yet maintained compatibility with wearable power budgets.
+ER  - 
+
+TY  - CONF
+TI  - Design and Implementation of a Proactive Safety and Anti-Theft Framework for Two-Wheelers Using Edge Vision and ESP32
+T2  - 2026 6th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)
+SP  - 1226
+EP  - 1234
+AU  - N. R
+AU  - N. r. M
+AU  - N. G
+AU  - A. N S
+PY  - 2026
+KW  - Vehicles
+KW  - Ignition
+KW  - Image sensors
+KW  - Timing
+KW  - Helmets
+KW  - Safety
+KW  - Monitoring
+KW  - Signal detection
+KW  - Hardware
+KW  - Security
+KW  - Two-Wheeler Security
+KW  - Facial Recognition
+KW  - Helmet Detection
+KW  - Theft Prevention System
+KW  - Embedded systems
+KW  - IoT based Monitoring
+DO  - 10.1109/ICTMIM68190.2026.11507359
+JO  - 2026 6th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 6th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)
+Y1  - 8-10 April 2026
+AB  - This paper presents a proactive, embedded system framework for two-wheeler safety and theft prevention. This idea shifts the attention to prevention ignition control rather than reactive post-theft alerts. The ESP32 microcontroller uses the GPIO, ADC and UART interfaces to control the real-time data. The integration of a deep learning unit, that executes facial recognition with a 95.7 % accuracy, drowsiness detection and helmet detection algorithms with a $\mathbf{9 8. 4 \%}$ accuracy is a key innovation. It also sends highlevel safety signals to the ESP32 through a serial interface to authorize engine ignition. In Comparison to monolithic models, that typically exhibit latency exceeding 2000 ms, the architecture maintains a deterministic response window of $\mathbf{8 5 0}-\mathbf{1 1 0 0 m s}$, resulting in 50 % reduction. This system employs a dual-power architecture for continuous safety monitoring, charging a backup battery while it is operating and switching to a low power monitoring mode when the ignition is off. The SW-420 vibration sensor uses digital interrupt pins with threshold-based triggering to identify tampering. When the anomaly has been identified, this system activates a relaycontrolled ignition cut-off and activates a NEO-6M GPS module to send exact coordinates. To ensure safe driving, this framework additionally includes an RTD sensor for ADC-based temperature monitoring and alcohol detection. Both rider safety and vehicle security are guaranteed by this autonomous solution.
+ER  - 
+
+TY  - CONF
+TI  - A Low-Cost Autonomous Navigator for Obstacle Avoidance and Path Redirection in Unstructured Environments
+T2  - 2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity
+SP  - 1
+EP  - 6
+AU  - A. S. Ghosh
+AU  - A. Gupta
+AU  - A. Dubey
+AU  - D. Bisen
+PY  - 2025
+KW  - Navigation
+KW  - Decision making
+KW  - Wires
+KW  - Wheels
+KW  - Signal processing algorithms
+KW  - Pulse width modulation
+KW  - Robot sensing systems
+KW  - Motors
+KW  - Acoustics
+KW  - Collision avoidance
+KW  - L298N motor driver
+KW  - PWM
+KW  - 9V battery
+KW  - HC-SR04 ultrasonic sensors
+DO  - 10.1109/iSSSC66652.2025.11388686
+JO  - 2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity
+Y1  - 6-8 Nov. 2025
+AB  - The Autonomous Navigator project entails the development of an Obstacle Avoidance Robot, an entirely self-operating system capable of navigating a defined environment while detecting and responding to physical obstructions. The robot utilizes an HC-SR04 ultrasonic sensor for distance measurement, while an Arduino Uno microcontroller manages the control logic and decision-making processes. BO geared motors, driven via an L298N motor driver, enable variable speed and directional control. The system is powered by a 9V supply and uses basic obstacle-avoidance algorithms that allow the robot to stop, reverse, and change direction when required. Motor control is optimized for energy efficiency through Pulse Width Modulation (PWM). The inclusion of jumper wires and a castor wheel enhances both portability and ease of assembly. This setup demonstrates that autonomous operation can be achieved using low-cost hardware and straightforward programming. The work also provides a foundation for future improvements, including the integration of machine learning techniques to enhance real-time decision-making and environmental perception.
+ER  - 
+
+TY  - CONF
+TI  - A European Roadmap to Leverage RISC-V in Space Applications
+T2  - 2022 IEEE Aerospace Conference (AERO)
+SP  - 1
+EP  - 7
+AU  - G. Furano
+AU  - S. Di Mascio
+AU  - A. Menicucci
+AU  - C. Monteleone
+PY  - 2022
+KW  - Space vehicles
+KW  - Memory management
+KW  - Ecosystems
+KW  - Europe
+KW  - Aerospace electronics
+KW  - Silicon
+DO  - 10.1109/AERO53065.2022.9843361
+JO  - 2022 IEEE Aerospace Conference (AERO)
+IS  - 
+SN  - 1095-323X
+VO  - 
+VL  - 
+JA  - 2022 IEEE Aerospace Conference (AERO)
+Y1  - 5-12 March 2022
+AB  - RISC-V is an open and modular Instruction Set Architecture(ISA) which is rapidly growing in popularity in terrestrial applications. This paper presents the place in future space embedded systems ESA's roadmap for RISC-V based processors. In order to satisfy different applications with contrasting requirements in satellite data systems, four different types of processors are identified: 1) General-Purpose (GP) processors for payloads 2) main platform On-Board Computers (OBCs) controllers 3) low-area/low-power microcontrollers (uCs), 4) enhanced payload processors with support for Artificial Intelligence (AI). We also describe the state of the art of the RISC-V software ecosystem, including the currently available hardware platforms, with a focus on developments for space applications and what has already been done in the European Space Industry. Finally, planned activities are presented, with a focus on the role of the European ecosystem.
+ER  - 
+
+TY  - CONF
+TI  - True Random Number Generator based on Voltage-Gated Spintronic structure
+T2  - 2023 36th International Conference on VLSI Design and 2023 22nd International Conference on Embedded Systems (VLSID)
+SP  - 377
+EP  - 382
+AU  - A. P. B
+AU  - T. S. Warrier
+PY  - 2023
+KW  - Torque
+KW  - Stability criteria
+KW  - NIST
+KW  - Orbits
+KW  - Generators
+KW  - Circuit stability
+KW  - Junctions
+KW  - True Random Number Generation
+KW  - Magnetic tunnel junction (MTJ)
+KW  - Spin Orbit Torque (SOT)
+KW  - Voltage-gated SOT (VGSOT)
+KW  - Thermal stability
+DO  - 10.1109/VLSID57277.2023.00081
+JO  - 2023 36th International Conference on VLSI Design and 2023 22nd International Conference on Embedded Systems (VLSID)
+IS  - 
+SN  - 2380-6923
+VO  - 
+VL  - 
+JA  - 2023 36th International Conference on VLSI Design and 2023 22nd International Conference on Embedded Systems (VLSID)
+Y1  - 8-12 Jan. 2023
+AB  - On-chip True Random Number Generator (TRNG) forms an integral part of a number of cryptography systems in multi-core processors and communication networks. TRNGs are also used in deep learning and neural network platforms for power efficient computations. Conventional TRNGs are implemented using artificially created thermal agitations in CMOS circuits, comparators, and shift registers but have high power dissipation and a large area overhead. Several magnetic tunnel junction (MTJ) based TRNG designs in literature employ current control and post-process approaches to generate random numbers. Though these TRNG designs perform well in terms of leakage power, speed and density, they require a high switching current that leads to high energy dissipation during writes. Further, post-processing circuitry for improving the quality of randomness leads to power and area overheads. To address these challenges, the paper proposes a TRNG design based on ultra low power consuming Voltage-Gated Spin Orbit Torque (VGSOT) MTJs. The thermal stability $(\Delta)$ values of the VGSOT-MTJ is tuned to enhance it randomness making it suitable for TRNG applications. The quality of the output bitstream generated by the proposed TRNG design is found to be truly random when evaluated using the test provided by the National Institute of Standards and Technology (NIST). Statistical analysis through histogram and autocorrelation plots also indicate that the generated random numbers are independent and non-correlated. The proposed TRNG design has an average increase of 50% in bitstream generation speed. The TRNG generates better random numbers by consuming only 9% of the energy consumed by CMOS-TRNG. It also has an area reduction of 60% compared to conventional CMOS-based TRNG design.
+ER  - 
+
+TY  - CONF
+TI  - VisionAid Band: Real-Time Smart Navigational and Alert Support System for Visually Impaired Persons Using Wearable Technology
+T2  - 2025 2nd International Conference on Computational Intelligence, Communication Technology and Networking (CICTN)
+SP  - 626
+EP  - 631
+AU  - K. Kumar
+AU  - A. Verma
+AU  - P. Verma
+PY  - 2025
+KW  - Power demand
+KW  - Navigation
+KW  - Visual impairment
+KW  - Tactile sensors
+KW  - Prototypes
+KW  - Assistive technologies
+KW  - User interfaces
+KW  - Real-time systems
+KW  - Wearable devices
+KW  - Testing
+KW  - Assistive Technology
+KW  - Visual Impairment
+KW  - Sensor Integration
+KW  - Mobility Enhancement
+KW  - Auditory Feedback
+KW  - Environmental Interpretation
+DO  - 10.1109/CICTN64563.2025.10932434
+JO  - 2025 2nd International Conference on Computational Intelligence, Communication Technology and Networking (CICTN)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 2nd International Conference on Computational Intelligence, Communication Technology and Networking (CICTN)
+Y1  - 6-7 Feb. 2025
+AB  - The "VisionAid Band" represents a groundbreaking advancement in assistive technology, designed to empower visually impaired individuals by enhancing their spatial awareness and mobility through an innovative, low-cost solution. Utilising an Arduino-UNO, ultrasonic sensor, and vibrator sensors to interpret the environment, translating physical obstacles into auditory or tactile feedback that guides users safely around their surroundings. The device’s affordability and simplicity are pivotal in addressing the accessibility gap in current assistive technologies, which are often prohibitively expensive or complex. This paper details the development process of the VisionAid Band, from conceptualisation to prototype testing. It discusses the selection of the microcontroller platform, sensor integration, and the development of algorithms that efficiently process sensor data to provide real-time, intuitive feedback to the user. Emphasis is placed on the device’s design considerations, including ergonomics, power consumption, and user interface, ensuring that the VisionAid Band is effective but also comfortable and user-friendly. Through a series of controlled experiments and user feedback sessions, the effectiveness of the VisionAid Band in improving navigational abilities among visually impaired participants is evaluated. Preliminary results indicate a significant enhancement in users’ ability to navigate complex environments safely and confidently. The paper concludes with a discussion of potential improvements, future enhancements, and the broader implications of the VisionAid Band on the accessibility and independence of individuals with visual impairments. The VisionAid Band exemplifies how low-cost, technology-driven solutions can substantially impact the quality of life for people with disabilities. Its development underscores the potential of innovative engineering to address critical challenges in accessibility, paving the way for more inclusive technology solutions in the future.
+ER  - 
+
+TY  - CONF
+TI  - An Experimental Framework for Demonstrating the Reliability and Efficacy of SRAM as Device Identifier in Secure PUF-Based IoT Authentication
+T2  - 2024 6th International Conference on Blockchain Computing and Applications (BCCA)
+SP  - 302
+EP  - 309
+AU  - C. Felicetti
+AU  - F. Capparelli
+AU  - A. Tagarelli
+AU  - D. Saccà
+PY  - 2024
+KW  - Scalability
+KW  - Authentication
+KW  - Random access memory
+KW  - Stability analysis
+KW  - Hardware
+KW  - Internet of Things
+KW  - Security
+KW  - Reliability
+KW  - Object recognition
+KW  - Thermal stability
+DO  - 10.1109/BCCA62388.2024.10844489
+JO  - 2024 6th International Conference on Blockchain Computing and Applications (BCCA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 6th International Conference on Blockchain Computing and Applications (BCCA)
+Y1  - 26-29 Nov. 2024
+AB  - The expansion of the Internet of Things (IoT) has significantly improved efficiency and connectivity across various sectors, but it has also increased the vulnerability of these systems to security threats such as unauthorized access and data tampering. Traditional security solutions often fall short due to the unique challenges of IoT environments, including heterogeneous device types, limited computational power, and the need for low-power operations. This paper explores the application of Physically Unclonable Functions (PUFs), utilizing inherent physical variations in hardware to generate unique, device-specific identifiers for robust device authentication. Specifically, this study employs Static Random-Access Memory (SRAM) as a reliable identifier by leveraging its unique power-up states.An experimental framework was established, involving Arduino Uno R3 boards equipped with ATmega328p microcontrollers, where 4,000 SRAM readouts were collected under various conditions to test the stability and uniqueness of SRAMbased PUF fingerprints. Preliminary results demonstrate high levels of stability and uniqueness, confirming the potential of SRAM-based PUFs for secure IoT applications. The findings not only validate the effectiveness of SRAM-based PUFs in enhancing IoT security but also pave the way for future research to optimize and expand the use of this technology in securing IoT devices against emerging threats.
+ER  - 
+
+TY  - CONF
+TI  - An IoT based Environment Monitoring System
+T2  - 2020 3rd International Conference on Intelligent Sustainable Systems (ICISS)
+SP  - 1119
+EP  - 1124
+AU  - M. N. Hassan
+AU  - M. R. Islam
+AU  - F. Faisal
+AU  - F. H. Semantha
+AU  - A. H. Siddique
+AU  - M. Hasan
+PY  - 2020
+KW  - Monitoring
+KW  - Temperature sensors
+KW  - Temperature measurement
+KW  - Humidity
+KW  - Gases
+KW  - Batteries
+KW  - Gas detectors
+KW  - IoT
+KW  - environment
+KW  - big data
+KW  - machine learning
+DO  - 10.1109/ICISS49785.2020.9316050
+JO  - 2020 3rd International Conference on Intelligent Sustainable Systems (ICISS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2020 3rd International Conference on Intelligent Sustainable Systems (ICISS)
+Y1  - 3-5 Dec. 2020
+AB  - In recent years, people are getting more conscious of the environment they are living in. This consciousness is driving the need to develop a reliable environmental monitoring system. An environmental air quality monitoring system also has industrial application. In mining or in heavy industry, there is a possibility of air contamination by different harmful gases. In such hazardous situations, an environmental monitoring system can potentially save the life of the workers. In such large-scale sensor deployment, there are data collection, data management, connection, and power consumption issues. IoT technology is specifically suited for this sort of need. This paper presents an IoT based framework that effectively monitors the change in an environment using sensors, microcontroller, and IoT based technology. Users can monitor temperature, humidity, detect the presence of harmful gases both in the indoor and outdoor environment using the proposed module. The data is stored in the web server and the user can access the data anywhere in the world through an internet connection. In the proposed work a web application is developed to provide vital information to the user. The user can also set up a notification for critical changes in the sensor data. In comparison to other closely related systems, the proposed system is a low-cost one, accurate and user friendly. It is also cloud-based and has easy monitoring and data visualization modules. The system has been evaluated in different stages. After testing all the functions in different conditions, it shows a high degree of accuracy and reliability.
+ER  - 
+
+TY  - CONF
+TI  - Real-Time Obstacle Detection for Visually Impaired Users Using an Arduino-Based Smart Blind Stick
+T2  - 2026 6th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)
+SP  - 1026
+EP  - 1030
+AU  - V. S. P. Nayak
+AU  - V. Bellamkonda
+AU  - A. S. Neeraj
+AU  - S. Boggaram
+AU  - T. R. Male
+AU  - S. Apsingikar
+PY  - 2026
+KW  - Image sensors
+KW  - Acoustics
+KW  - PIN photodiodes
+KW  - Pins
+KW  - Printing
+KW  - Light emitting diodes
+KW  - Distance measurement
+KW  - Timing
+KW  - Lighting
+KW  - Vibrations
+KW  - Arduino Uno
+KW  - LED
+KW  - Buzzer
+KW  - Ultrasonic sensor (HC-SR04)
+KW  - Vibrator
+DO  - 10.1109/ICTMIM68190.2026.11507558
+JO  - 2026 6th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 6th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)
+Y1  - 8-10 April 2026
+AB  - A bright blind stick is an assistive device using sensors like ultrasonic and microcontrollers like Arduino, Raspberry Pi to detect obstacles and alert visually impaired persons through vibration or sound along with an alarm system to enhance safety and independence for visually impaired by providing real-time environmental feedback, with advanced versions adding GPS, SOS features, and even object recognition for comprehensive navigation support. Globally, millions of people are being affected by visual impairment, and presenting challenges in everyday tasks, it is difficult to find the obstacles presence while they move from one place to another, and the exact position of the stick is a challenging task for them when misplaced is done. The blind stick is user-friendly, gives quick response, it takes very low power, and a lighter weight. It is perfect to hold and fold for whoever is using it. An ultrasonic sound sensor, HC-SR04, is generally being used to detect the obstacle in the blind person path, to alert blind person a buzzer is used. Arduino Uno is used in the proposed system implementation. This walking stick can be used by the blind people for safe navigation. Obstacles are being detected with a range of 15 to 60 cm distance. Results demonstrate good accuracy and user satisfaction. Future work includes providing a comprehensive solution with deep learning-based object recognition, health, and location monitoring through IoT capabilities.
+ER  - 
+
+TY  - CONF
+TI  - Gesture-Driven Home Automation System- using Smart Gloves
+T2  - 2025 2nd International Conference on Computational Intelligence and Computing Applications (ICCICA)
+SP  - 329
+EP  - 334
+AU  - S. P. Vaidya
+AU  - A. Tyagi
+AU  - T. D. Devi
+AU  - P. Devika
+AU  - P. M
+PY  - 2025
+KW  - Wireless communication
+KW  - Hands
+KW  - Home appliances
+KW  - Visualization
+KW  - Flexible printed circuits
+KW  - Smart homes
+KW  - Control systems
+KW  - Real-time systems
+KW  - Motion detection
+KW  - Relays
+KW  - Smart Gloves
+KW  - IoT
+KW  - Control Home Appliance
+KW  - Hand Gesture
+KW  - Motion sensors
+KW  - Finger gestures
+DO  - 10.1109/ICCICA67008.2025.11337339
+JO  - 2025 2nd International Conference on Computational Intelligence and Computing Applications (ICCICA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 2nd International Conference on Computational Intelligence and Computing Applications (ICCICA)
+Y1  - 30-31 Oct. 2025
+AB  - The rise of home automation has transformed how we manage living spaces, enabling seamless control of devices like lighting, appliances, and security systems. However, conventional methods such as voice commands, mobile apps, or physical switches can be inconvenient or inaccessible for individuals with mobility impairments or in hands-free scenarios. To address these challenges, this project proposes an innovative IoT-based home automation system driven by smart gloves equipped with motion sensors. These gloves allow users to control appliances, such as bulbs and fans, through intuitive single-finger gestures. Each sensor in the glove is mapped to a specific appliance, ensuring precise and responsive operation. An Arduino microcontroller processes the sensor data and sends commands to relay modules, which toggle the connected appliances on or off. Designed with accessibility in mind, this system eliminates the need for traditional switches or remote controls, making it ideal for individuals with physical disabilities. Real-time feedback is provided via an integrated LCD module, enhancing user interaction and system usability. The design emphasizes energy efficiency and scalability, making it suitable for modern residential applications. Looking ahead, the paper aims to incorporate advanced gesture recognition through machine learning, integrate voice command functionality, and expand control to additional appliances, aligning with the evolving needs of smart home technologies. This gesturedriven system integrates smart gloves with IoT frameworks to deliver a responsive, user-friendly, and inclusive solution for contemporary smart homes.
+ER  - 
+
+TY  - JOUR
+TI  - Optimization of Memristive Crossbar Array for Physical Unclonable Function Applications
+T2  - IEEE Access
+SP  - 84480
+EP  - 84489
+AU  - M. I. Khan
+AU  - S. Ali
+AU  - A. A. Ikram
+AU  - A. Bermak
+PY  - 2021
+KW  - Memristors
+KW  - Physical unclonable function
+KW  - Resistance
+KW  - Switches
+KW  - Threshold voltage
+KW  - Histograms
+KW  - Mathematical model
+KW  - Memristor
+KW  - PUF
+KW  - memristive crossbar
+KW  - hardware security
+KW  - noise margin
+KW  - IoT security
+DO  - 10.1109/ACCESS.2021.3087810
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 9
+VL  - 9
+JA  - IEEE Access
+Y1  - 2021
+AB  - Memristive crossbar Physical Unclonable Function (PUF) structures are emerging as strong security primitives for resource-constrained devices demanding good retention time, negligible standby power, small size, and ultra-low power operating requirements. Memristive PUF exploits the inherent high process variations of a memristor as a source of entropy to generate device-specific signatures. These PUFs need to be strong enough to deal with active and passive attacks as well as machine learning attacks, hence requires more device-to-device variability. Memristive PUF requires dense crossbar architecture to generate unique, uniform, and reliable device signatures. Dense memristive crossbars (Xbar) face the challenges of low noise margin, proper load resistance selection, scalability, and a precise sense circuitry at the load resistance side to read the resistive state of a memristor accurately. In this work, we have simulated and optimized the load resistance of memristive scaled up crossbar arrays. We have used two of our fabricated devices for memristive crossbar PUF simulation. The proposed crossbar PUF architecture satisfies the basic PUF evaluation metrics and improves noise margin (NM). The load resistance is optimized through MATLAB simulation. The impact of optimized load resistance on Xbar architecture is observed to be noticeable and around 18% improvement in the noise margin was observed when the crossbar is scaled up from 16×2 to 128×2.
+ER  - 
+
+TY  - JOUR
+TI  - Guest Editorial: Ultralow-Power Technologies for Edge Computing in Human-Machine Interface Applications
+T2  - IEEE Transactions on Biomedical Circuits and Systems
+SP  - 2
+EP  - 4
+AU  - E. Donati
+AU  - B. Zhao
+AU  - S. Benatti
+AU  - A. Cossettini
+PY  - 2025
+KW  - Special issues and sections
+KW  - Low power electronics
+KW  - Human computer interaction
+KW  - Edge computing
+DO  - 10.1109/TBCAS.2025.3533805
+JO  - IEEE Transactions on Biomedical Circuits and Systems
+IS  - 1
+SN  - 1940-9990
+VO  - 19
+VL  - 19
+JA  - IEEE Transactions on Biomedical Circuits and Systems
+Y1  - Feb. 2025
+AB  - 
+ER  - 
+
+TY  - CONF
+TI  - Invited Talk 2: Ultra-Low Power Neural Network Processors using Analog-Based Computation
+T2  - 2024 9th International Conference on Integrated Circuits, Design, and Verification (ICDV)
+SP  - xviii
+EP  - xviii
+PY  - 2024
+DO  - 10.1109/ICDV61346.2024.10616603
+JO  - 2024 9th International Conference on Integrated Circuits, Design, and Verification (ICDV)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 9th International Conference on Integrated Circuits, Design, and Verification (ICDV)
+Y1  - 6-7 June 2024
+AB  - 
+ER  - 
+
+TY  - CONF
+TI  - Session 15 Overview: ML Processors
+T2  - 2022 IEEE International Solid-State Circuits Conference (ISSCC)
+SP  - 244
+EP  - 245
+PY  - 2022
+DO  - 10.1109/ISSCC42614.2022.9731613
+JO  - 2022 IEEE International Solid-State Circuits Conference (ISSCC)
+IS  - 
+SN  - 2376-8606
+VO  - 65
+VL  - 65
+JA  - 2022 IEEE International Solid-State Circuits Conference (ISSCC)
+Y1  - 20-26 Feb. 2022
+AB  - Machine learning processors continue their rapid evolution, offering more flexible acceleration of inference and training and implementation in the most advanced CMOS technology nodes such as 4nm. Compute-in-memory (CIM) architectures are continuing to show further improvements and thus gain traction. Both digital and analog-circuit-based CIM have been used to enhance area and energy efficiency, while at the same time improving in flexibility to address various types of neural networks. ML processors are also being adopted in a wider variety of domains including ultra-low power and in-sensor computing applications. This session comprises nine papers, covering a diverse range of both architectural and circuit innovations, as well as application areas ranging from the cloud to in-sensor processors.
+ER  - 
+
+TY  - CONF
+TI  - Session 9 Overview: ML Processors From Cloud to Edge
+T2  - 2021 IEEE International Solid-State Circuits Conference (ISSCC)
+SP  - 142
+EP  - 143
+AU  - S. Lim
+AU  - L. Benini
+AU  - V. Sze
+PY  - 2021
+DO  - 10.1109/ISSCC42613.2021.9365814
+JO  - 2021 IEEE International Solid-State Circuits Conference (ISSCC)
+IS  - 
+SN  - 2376-8606
+VO  - 64
+VL  - 64
+JA  - 2021 IEEE International Solid-State Circuits Conference (ISSCC)
+Y1  - 13-22 Feb. 2021
+AB  - Significant progress has been made in machine learning processor design in two different but important topic areas. The first addresses flexible accelerators for inference and training in the most advanced CMOS technology nodes (e.g. 5nm and 7nm) for mobile and the cloud. The second topic area covers application-specific acceleration engines for ultra-low-power applications, including wearable devices. This session comprises nine papers, covering a diverse set of neural networks targeted at a wide range of applications, including gesture recognition, smart cameras, speech-to-text and keyword spotting.
+ER  - 
+
+TY  - CONF
+TI  - Session 29 Overview: Digital Circuits for Computing, Clocking and Power Management
+T2  - 2021 IEEE International Solid-State Circuits Conference (ISSCC)
+SP  - 402
+EP  - 403
+AU  - P. -H. Hsieh
+AU  - M. Seok
+AU  - K. Bowman
+PY  - 2021
+DO  - 10.1109/ISSCC42613.2021.9365765
+JO  - 2021 IEEE International Solid-State Circuits Conference (ISSCC)
+IS  - 
+SN  - 2376-8606
+VO  - 64
+VL  - 64
+JA  - 2021 IEEE International Solid-State Circuits Conference (ISSCC)
+Y1  - 13-22 Feb. 2021
+AB  - In this session, eight papers highlight advancement in digital circuits for computing, clocking and power management. For computing, two papers demonstrate: 1) RRAM-based in-memory computing for deep convolutional neural networks, and 2) a dynamic-precision bit-serial spatial accelerator for solving differential equations. For clocking, three papers demonstrate: 1) a fast-lock wide-range clock generator with asynchronous adaptive-droop mitigation, 2) a fractional-N MDLL with a background DTC calibration, and 3) a fractional output divider with replica-DTC-free background calibration. The last three papers focus on digital power management, demonstrating: 1) a distributed digital low-dropout (DLDO) voltage regulator with a high power density and a wide load current range in 5nm FinFET technology; 2) a single-inductor 4-output power converter with dynamic droop allocation and adaptive clocking, and 3) an ultra-low-power SoC with integrated dynamic voltage stacking.
+ER  - 
+
+TY  - CONF
+TI  - PULP: Extreme Energy Efficiency for Extreme Edge AI Acceleration
+T2  - 2022 11th Mediterranean Conference on Embedded Computing (MECO)
+SP  - 1
+EP  - 1
+AU  - L. Benini
+PY  - 2022
+KW  - Machine learning
+KW  - Energy efficiency
+KW  - Embedded computing
+KW  - Sensors
+KW  - Program processors
+KW  - Parallel processing
+KW  - Low-power electronics
+DO  - 10.1109/MECO55406.2022.9797094
+JO  - 2022 11th Mediterranean Conference on Embedded Computing (MECO)
+IS  - 
+SN  - 2637-9511
+VO  - 
+VL  - 
+JA  - 2022 11th Mediterranean Conference on Embedded Computing (MECO)
+Y1  - 7-10 June 2022
+AB  - The next wave of pervasive AI pushes machine learning (ML) acceleration toward the extreme edge, with mW power budgets, while at the same time it raises the bar in terms of accuracy and capabilities, with new ML models being propose on a daily basis. To succeed in this balancing act, we need principled ways to walk the line between flexible and highly specialized ML acceleration architectures. In this talk I will detail on how to walk the line, drawing from the experience of the open PULP (Parallel Ultra-Low Power) platform, based on ML-enhanced RISC-V processors coupled with domain-specific acceleration engines.
+ER  - 
+
+TY  - CONF
+TI  - Keynote Talk: Ultra-Low Power and Flexible Asynchronous Interconnect Technology for Large-Scale Neuromorphic Computing
+T2  - 2022 15th IEEE/ACM International Workshop on Network on Chip Architectures (NoCArc)
+SP  - 1
+EP  - 1
+AU  - D. Bertozzi
+PY  - 2022
+DO  - 10.1109/NoCArc57472.2022.9911279
+JO  - 2022 15th IEEE/ACM International Workshop on Network on Chip Architectures (NoCArc)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 15th IEEE/ACM International Workshop on Network on Chip Architectures (NoCArc)
+Y1  - 2-2 Oct. 2022
+AB  - The human brain has something very special about energy efficiency. This is the key rationale behind the current surge of interest in neuromorphic computing. In this domain, Spiking Neural Networks are the preferred model of computation because of the high degree of sparseness in their activity in both space and time, which holds promise of ultra-low power, fast and event-driven information processing. Asynchronous realizations of neuromorphic systems are the best match with their event-driven model of computation (and communication!), since spikes can be generated, routed and consumed in an event-driven manner with maximal activity gating during idle periods. Most large-scale neuromorphic computing systems use networks-on-chip (NoCs) as communication fabric for their massively-parallel neurosynaptic framework. However, not all of them (especially academic ones) are asynchronous, since design methods and tools for asynchronous NoC design are still far from consolidated, lack optimality and/or flexibility, and are not available for the research community at large. In the best case, when asynchronous NoCs are deployed (especially in industry-driven prototypes), they seem to have been force-fitted into the new environment, since their design goals are at odds with the ultra-low power requirements of neuromorphic computing. This keynote will review state-of-the-art in large-scale neuromorphic computing systems, highlight their massive connectivity requirements and the pivotal role that interconnect technologies play to bring scalability and power efficiency to the next step. Along this direction, it will present a promising asynchronous interconnect technology combining synchronous-equivalent design flexibility with ultra-low energy-per-bit and area footprint, which lays the groundwork for asynchronous NoCs better suited for use as neuromorphic hardware.
+ER  - 
+
+
