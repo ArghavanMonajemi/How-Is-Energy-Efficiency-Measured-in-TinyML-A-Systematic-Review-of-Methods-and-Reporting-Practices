@@ -1,0 +1,5 @@
+yearly counts 2018-2025: [1, 1, 4, 6, 6, 5, 12, 11]
+chi2(7) = 20.09, p = 0.0054
+Kendall tau-b = 0.74, p = 0.0120
+Poisson IRR/year = 1.33 (95% CI 1.16-1.54), p = 0.0001
+dispersion = 0.66
