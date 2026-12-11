@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Data and code for: How Is Energy Efficiency Measured in TinyML? A Systematic Review of Methods and Reporting Practices"
+type: dataset
+authors:
+  - family-names: "Monajemi"
+    given-names: "Arghavan"
+    affiliation: "University of Kurdistan"
+  - family-names: "Pir mohammadiani"
+    given-names: "Rojiar"
+    affiliation: "University of Kurdistan"
+version: "1.0.0"
+date-released: "2026-12-11"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/ArghavanMonajemi/How-Is-Energy-Efficiency-Measured-in-TinyML-A-Systematic-Review-of-Methods-and-Reporting-Practices"
+keywords:
+  - TinyML
+  - energy efficiency
+  - systematic literature review
+  - PRISMA 2020
+  - microcontrollers
+abstract: >-
+  Extraction dataset (46 studies), search strings, screening decisions and analysis
+  scripts for a PRISMA 2020 systematic review of how energy efficiency is measured
+  and reported in TinyML optimization research (2018-2025).
