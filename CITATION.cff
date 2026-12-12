@@ -10,10 +10,8 @@ authors:
     given-names: "Rojiar"
     affiliation: "University of Kurdistan"
 version: "1.0.0"
-date-released: "2026-12-11"
-license:
-  - MIT
-  - CC-BY-4.0
+date-released: "2026-12-12"
+license: CC-BY-4.0
 repository-code: "https://github.com/ArghavanMonajemi/How-Is-Energy-Efficiency-Measured-in-TinyML-A-Systematic-Review-of-Methods-and-Reporting-Practices"
 keywords:
   - TinyML
