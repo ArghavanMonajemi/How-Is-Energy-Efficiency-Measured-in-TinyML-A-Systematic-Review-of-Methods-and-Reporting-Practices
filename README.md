@@ -67,7 +67,7 @@ Exclusion reasons at the full-text stage and the complete screening procedure ar
 | Bibliographic | `id`, `DOI`, `title`, `year`, `venue`, `publication type` |
 | Context | `Application Domain`, `Task`, `Dataset` |
 | Hardware | `Target Hardware`, `Hardware Class` |
-| Model | `ML architecture`, `precision`, `Model Size or Params`, `Memory Footprint` |
+| Model | `ML architecture`, `precision` |
 | Optimization | `primary optimization category`, `Secondry optimization category`, `specific optimization method`, `optimization target`, `baseline comparator` |
 | Evaluation | `energy power metric`, `energy power values`, `accuracy metric`, `accuracy requirement`, `latency inference time`, `measurement type`, `measurement setup` |
 | Notes | `main findings`, `limitations`, `notes on comparability` |
@@ -91,7 +91,7 @@ Run the scripts from any directory; they find the data through their own locatio
 
 | Script | Reads | Writes |
 |---|---|---|
-| `01_make_statistics.py` | `data/extracted_data.xlsx` | `analysis/results/generated_results_statistics.xlsx` (18 worksheets of summary tables: publications per year, optimization categories and their combinations by phase, hardware platforms and families, ML architectures, precision, measurement types and others) |
+| `01_make_statistics.py` | `data/extracted_data.xlsx` | `analysis/results/generated_results_statistics.xlsx` (16 worksheets of summary tables: publications per year, optimization categories and their combinations by phase, hardware platforms and families, ML architectures, precision, measurement types and others) |
 | `02_trend_tests.py` | `data/extracted_data.xlsx` | `analysis/results/trend_tests.txt` |
 
 `01_make_statistics.py` exits with an error if a category cell in the dataset is empty or

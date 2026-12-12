@@ -60,33 +60,3 @@ short papers, posters and tutorials were excluded.
 | Full-text assessment | 435 of the 442 retrieved (7 not obtainable); each paper checked against IC1 to IC7 |
 | Citation expansion | Forward snowballing with ResearchRabbit from the 41 included studies: 1,188 candidates, 58 reports sought, 2 not retrieved, 56 assessed with the same criteria |
 | Final corpus | 41 studies from the database search + 5 from snowballing = **46** |
-
-## 5. Reason codes for exclusion at full text
-
-These codes are used in `screening/fulltext_assessment.csv` and match Figure 1 and Table 3
-of the manuscript.
-
-| Code | Meaning | Database search (n = 435) | Snowballing (n = 56) |
-|---|---|---:|---:|
-| `IC2` | Platform not MCU-class | 125 | 24 |
-| `IC5_6` | No quantitative energy metric, or invalid or insufficiently described energy evaluation | 243 | 21 |
-| `OTHER` | Any other inclusion criterion not met | 26 | 6 |
-| `INCLUDED` | Met all criteria | 41 | 5 |
-
-Check: 125 + 243 + 26 + 41 = 435 and 24 + 21 + 6 + 5 = 56.
-
-## 6. Data extraction rules
-
-Data were extracted into a spreadsheet (fields are listed in
-`data/codebook.md`). When a study reported several configurations, one result was selected
-per metric:
-
-1. If the paper defined an explicit accuracy threshold, the configuration with the lowest
-   energy consumption that satisfied it was selected.
-2. If no accuracy requirement was specified, the configuration the authors highlighted as
-   primary was extracted.
-3. If both simulation and physical measurement results were reported, the physical
-   hardware measurement was used.
-
-Because tasks, baselines and metrics differ across studies, extracted values are used
-descriptively and are not ranked or aggregated.

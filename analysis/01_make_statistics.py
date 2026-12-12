@@ -467,101 +467,8 @@ precision_stats = (
     .rename(columns={"precision category": "precision"})
 )
 
-
 # --------------------------------------------------
-# 15. MEMORY MODEL DISTRIBUTION
-# --------------------------------------------------
-
-memory_models = df[
-    [
-        "Memory Footprint",
-        "Model Size or Params",
-        "precision",
-        "title"
-    ]
-].copy()
-
-memory_models.columns = [
-    "Flash + RAM total memory",
-    "Parameter Range",
-    "precision",
-    "paper"
-]
-
-# Keep original reported values rather than estimating
-# missing model sizes or memory measurements.
-
-
-# --------------------------------------------------
-# 16. MEMORY FOOTPRINT DISTRIBUTION
-# --------------------------------------------------
-
-def memory_to_kb(value):
-
-    if pd.isna(value):
-        return np.nan
-
-    value = str(value).strip()
-
-    if value.lower() in [
-        "not reported", "na", "n/a", ""
-    ]:
-        return np.nan
-
-    # Extract the first numeric value and its unit
-    match = re.search(
-        r"([\d.]+)\s*(kb|kB|mb|MB)",
-        value
-    )
-
-    if not match:
-        return np.nan
-
-    number = float(match.group(1))
-    unit = match.group(2).lower()
-
-    if unit == "mb":
-        return number * 1024
-
-    return number
-
-
-memory_kb = df["Memory Footprint"].apply(memory_to_kb)
-
-def memory_range(value):
-
-    if pd.isna(value):
-        return "Not reported"
-
-    if value < 50:
-        return "<50 kB"
-    elif value <= 100:
-        return "50–100 kB"
-    elif value <= 300:
-        return "100–300 kB"
-    elif value <= 500:
-        return "300–500 kB"
-    return ">500 kB"
-
-
-memory_distribution = (
-    memory_kb.apply(memory_range)
-    .value_counts()
-    .reindex([
-        "<50 kB",
-        "50–100 kB",
-        "100–300 kB",
-        "300–500 kB",
-        ">500 kB",
-        "Not reported"
-    ], fill_value=0)
-    .rename_axis("Memory Range")
-    .reset_index(name="Count")
-)
-
-
-# --------------------------------------------------
-# 17. MEASUREMENT TYPES
+# 15. MEASUREMENT TYPES
 # --------------------------------------------------
 
 measurement_stats = distribution(
@@ -571,7 +478,7 @@ measurement_stats = distribution(
 
 
 # --------------------------------------------------
-# 18. EXPORT ALL SHEETS TO ONE EXCEL WORKBOOK
+# 16. EXPORT ALL SHEETS TO ONE EXCEL WORKBOOK
 # --------------------------------------------------
 
 sheets = {
@@ -590,8 +497,6 @@ sheets = {
     "energy metric": energy_metrics,
     "Architecture Type countsML arch": architecture_stats,
     "Precision Distribution": precision_stats,
-    "Memory model Distribution": memory_models,
-    "Memory Footprint Distribution": memory_distribution,
     "measurement_types": measurement_stats
 }
 
