@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133822.svg)](https://doi.org/10.5281/zenodo.25133822)
 # How Is Energy Efficiency Measured in TinyML? A Systematic Review of Methods and Reporting Practices
 
 Data, code and protocol documents for the systematic review *"How Is Energy Efficiency
@@ -135,8 +136,7 @@ See `CITATION.cff` (GitHub: "Cite this repository").
 > Measured in TinyML? A Systematic Review of Methods and Reporting Practices* (Version 1.0.0)
 > [Dataset]. https://github.com/ArghavanMonajemi/How-Is-Energy-Efficiency-Measured-in-TinyML-A-Systematic-Review-of-Methods-and-Reporting-Practices
  
-DOI: *to be added after the first Zenodo release*. The citation of the article will be added
-once it is published.
+The citation of the article will be added once it is published.
  
 ## Authors and contact
  
