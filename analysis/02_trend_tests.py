@@ -4,7 +4,7 @@ import numpy as np, pandas as pd, statsmodels.api as sm
 from scipy.stats import chisquare, kendalltau
 
 ROOT = Path(__file__).resolve().parents[1]
-df = pd.read_excel(ROOT / "data" / "extraction.xlsx")
+df = pd.read_excel(ROOT / "data" / "extracted_data.xlsx")
 counts = df["year"].value_counts().reindex(range(2018, 2026), fill_value=0).sort_index()
 years, n = counts.index.to_numpy(), counts.to_numpy()
 assert n.sum() == 46

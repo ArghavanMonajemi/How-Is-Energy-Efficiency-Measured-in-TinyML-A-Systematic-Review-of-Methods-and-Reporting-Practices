@@ -16,7 +16,7 @@ DATA_DIR = BASE_DIR / "data"
 RESULTS_DIR = BASE_DIR / "analysis" / "results"
 
 # File paths
-INPUT_FILE = DATA_DIR / "new_extracted_data.xlsx"
+INPUT_FILE = DATA_DIR / "extracted_data.xlsx"
 OUTPUT_FILE = RESULTS_DIR / "generated_results_statistics.xlsx"
 
 # Create output directory if necessary
