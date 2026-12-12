@@ -1,5 +1,6 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133822.svg)](https://doi.org/10.5281/zenodo.25133822)
 # How Is Energy Efficiency Measured in TinyML? A Systematic Review of Methods and Reporting Practices
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25133822.svg)](https://doi.org/10.5281/zenodo.25133822)
 
 Data, code and protocol documents for the systematic review *"How Is Energy Efficiency
 Measured in TinyML? A Systematic Review of Methods and Reporting Practices"*
@@ -134,8 +135,8 @@ See `CITATION.cff` (GitHub: "Cite this repository").
  
 > Monajemi, A., & Pir mohammadiani, R. (2026). *Data and code for: How Is Energy Efficiency
 > Measured in TinyML? A Systematic Review of Methods and Reporting Practices* (Version 1.0.0)
-> [Dataset]. https://github.com/ArghavanMonajemi/How-Is-Energy-Efficiency-Measured-in-TinyML-A-Systematic-Review-of-Methods-and-Reporting-Practices
- 
+> [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25133822
+
 The citation of the article will be added once it is published.
  
 ## Authors and contact
